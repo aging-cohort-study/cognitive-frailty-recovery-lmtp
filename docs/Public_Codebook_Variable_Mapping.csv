@@ -1,0 +1,1099 @@
+﻿cohort,wave,nominal_year,role,source,section,item,label,public_variables,scoring
+HRS,10,2010,History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI01,Self-rated health,r10shlt,"Codes 1, 2, 3, 4, 5 score 0, 0.25, 0.50, 0.75, 1 respectively."
+HRS,10,2010,History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI02,Difficulty dressing,r10dressa,0 scores 0. Both 1 and 2 score 1.
+HRS,10,2010,History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI03,Difficulty bathing,r10batha,0 scores 0. Both 1 and 2 score 1.
+HRS,10,2010,History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI04,Difficulty eating,r10eata,0 scores 0. Both 1 and 2 score 1.
+HRS,10,2010,History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI05,Difficulty getting into or out of bed,r10beda,0 scores 0. Both 1 and 2 score 1.
+HRS,10,2010,History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI06,Difficulty using the toilet,r10toilta,0 scores 0. Both 1 and 2 score 1.
+HRS,10,2010,History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI07,Difficulty managing money,r10moneya,0 scores 0. Both 1 and 2 score 1.
+HRS,10,2010,History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI08,Difficulty taking medicines,r10medsa,0 scores 0. Both 1 and 2 score 1.
+HRS,10,2010,History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI09,Difficulty shopping,r10shopa,0 scores 0. Both 1 and 2 score 1.
+HRS,10,2010,History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI10,Difficulty preparing a meal,r10mealsa,0 scores 0. Both 1 and 2 score 1.
+HRS,10,2010,History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI11,Difficulty walking,r10walk1a,0 scores 0. Both 1 and 2 score 1.
+HRS,10,2010,History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI12,Difficulty rising from a chair,r10chaira,0 scores 0. Both 1 and 2 score 1.
+HRS,10,2010,History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI13,Difficulty climbing several flights of stairs,r10climsa,0 scores 0. Both 1 and 2 score 1.
+HRS,10,2010,History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI14,Difficulty stooping or kneeling,r10stoopa,0 scores 0. Both 1 and 2 score 1.
+HRS,10,2010,History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI15,Difficulty lifting or carrying,r10lifta,0 scores 0. Both 1 and 2 score 1.
+HRS,10,2010,History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI16,Difficulty picking up a coin,r10dimea,0 scores 0. Both 1 and 2 score 1.
+HRS,10,2010,History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI17,Difficulty raising arms,r10armsa,0 scores 0. Both 1 and 2 score 1.
+HRS,10,2010,History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI18,Hypertension,r10hibpe,0 scores 0 and 1 scores 1.
+HRS,10,2010,History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI19,Diabetes,r10diabe,0 scores 0 and 1 scores 1.
+HRS,10,2010,History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI20,Cancer,r10cancre,0 scores 0 and 1 scores 1.
+HRS,10,2010,History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI21,Lung disease,r10lunge,0 scores 0 and 1 scores 1.
+HRS,10,2010,History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI22,Heart disease,r10hearte,0 scores 0 and 1 scores 1.
+HRS,10,2010,History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI23,Stroke,r10stroke,0 scores 0 and 1 scores 1.
+HRS,10,2010,History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI24,Arthritis,r10arthre,0 scores 0 and 1 scores 1.
+HRS,10,2010,History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI25,Depressed mood,r10depres,0 scores 0 and 1 scores 1.
+HRS,10,2010,History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI26,Everything felt like an effort,r10effort,0 scores 0 and 1 scores 1.
+HRS,10,2010,History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI27,Restless sleep,r10sleepr,0 scores 0 and 1 scores 1.
+HRS,10,2010,History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI28,Unhappiness,r10whappy,Reverse the positive item. 0 scores 1 and 1 scores 0.
+HRS,10,2010,History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI29,Lack of enjoyment,r10enlife,Reverse the positive item. 0 scores 1 and 1 scores 0.
+HRS,10,2010,History,RAND HRS Longitudinal File 1992–2022 v2,Cognition,C1,Immediate recall,r10imrc,"Use the score from 0 to 10 inclusive. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 2.0302346824359625, 3.007440756175403, 3.6060411051821166."
+HRS,10,2010,History,RAND HRS Longitudinal File 1992–2022 v2,Cognition,C2,Delayed recall,r10dlrc,"Use the score from 0 to 10 inclusive. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 0.4700737484036357, 1.3958134112331786, 2.039603036089586."
+HRS,10,2010,History,RAND HRS Longitudinal File 1992–2022 v2,Cognition,C3,Date orientation,r10mo r10dy r10yr r10dw,"Sum correct responses for month, day of month, year and weekday. Require all parts. Each scores 0 or 1. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 2.4107587962585924, 2.87935618080256, 3.126755421895263."
+HRS,10,2010,History,RAND HRS Longitudinal File 1992–2022 v2,State inputs,norms,Education for cognitive norms,raeduc,"1 maps to group 1, 2–4 to group 2 and 5 to group 3."
+HRS,10,2010,History,RAND HRS Longitudinal File 1992–2022 v2,State inputs,interview,Interview in this wave,inw10,Require 1 for a living state.
+HRS,10,2010,History,RAND HRS Longitudinal File 1992–2022 v2,Diagnostic exclusion,diagnosis,Alzheimer’s disease or dementia,r10alzhee r10demene,Require 0 for every listed field. A positive or missing value leaves the state unassigned.
+HRS,10,2010,History,Derived from the listed state inputs,State inputs,state,Living state,—,"Of 29 available deficits, require at least 24. Divide the sum by the valid count. Round to 12 decimal places. Frailty requires an index of at least 0.25. Require an education group and all three tests. Cognitive impairment requires at least two scores strictly below their cohort, wave and group means minus 1.5 standard deviations. State equals the frailty indicator plus twice the cognitive impairment indicator."
+HRS,10,2010,History,HRS leave-behind questionnaire,Engagement,soc,Social participation,mlb001c mlb001d mlb001f mlb001g,"Require codes 1–7 on all four items covering volunteering, charity work, a sport or social club and a nonreligious organization. Code 1 if any frequency is 1–5 (at least monthly), otherwise 0."
+HRS,10,2010,History,Harmonized HRS D,Engagement,dig,Digital or remote contact,r10email,"The core question mw303 covers regular internet use for email or other purposes. In the harmonized field, keep 1 for yes and 0 for no."
+HRS,11,2012,Baseline start / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI01,Self-rated health,r11shlt,"Codes 1, 2, 3, 4, 5 score 0, 0.25, 0.50, 0.75, 1 respectively."
+HRS,11,2012,Baseline start / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI02,Difficulty dressing,r11dressa,0 scores 0. Both 1 and 2 score 1.
+HRS,11,2012,Baseline start / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI03,Difficulty bathing,r11batha,0 scores 0. Both 1 and 2 score 1.
+HRS,11,2012,Baseline start / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI04,Difficulty eating,r11eata,0 scores 0. Both 1 and 2 score 1.
+HRS,11,2012,Baseline start / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI05,Difficulty getting into or out of bed,r11beda,0 scores 0. Both 1 and 2 score 1.
+HRS,11,2012,Baseline start / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI06,Difficulty using the toilet,r11toilta,0 scores 0. Both 1 and 2 score 1.
+HRS,11,2012,Baseline start / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI07,Difficulty managing money,r11moneya,0 scores 0. Both 1 and 2 score 1.
+HRS,11,2012,Baseline start / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI08,Difficulty taking medicines,r11medsa,0 scores 0. Both 1 and 2 score 1.
+HRS,11,2012,Baseline start / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI09,Difficulty shopping,r11shopa,0 scores 0. Both 1 and 2 score 1.
+HRS,11,2012,Baseline start / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI10,Difficulty preparing a meal,r11mealsa,0 scores 0. Both 1 and 2 score 1.
+HRS,11,2012,Baseline start / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI11,Difficulty walking,r11walk1a,0 scores 0. Both 1 and 2 score 1.
+HRS,11,2012,Baseline start / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI12,Difficulty rising from a chair,r11chaira,0 scores 0. Both 1 and 2 score 1.
+HRS,11,2012,Baseline start / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI13,Difficulty climbing several flights of stairs,r11climsa,0 scores 0. Both 1 and 2 score 1.
+HRS,11,2012,Baseline start / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI14,Difficulty stooping or kneeling,r11stoopa,0 scores 0. Both 1 and 2 score 1.
+HRS,11,2012,Baseline start / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI15,Difficulty lifting or carrying,r11lifta,0 scores 0. Both 1 and 2 score 1.
+HRS,11,2012,Baseline start / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI16,Difficulty picking up a coin,r11dimea,0 scores 0. Both 1 and 2 score 1.
+HRS,11,2012,Baseline start / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI17,Difficulty raising arms,r11armsa,0 scores 0. Both 1 and 2 score 1.
+HRS,11,2012,Baseline start / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI18,Hypertension,r11hibpe,0 scores 0 and 1 scores 1.
+HRS,11,2012,Baseline start / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI19,Diabetes,r11diabe,0 scores 0 and 1 scores 1.
+HRS,11,2012,Baseline start / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI20,Cancer,r11cancre,0 scores 0 and 1 scores 1.
+HRS,11,2012,Baseline start / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI21,Lung disease,r11lunge,0 scores 0 and 1 scores 1.
+HRS,11,2012,Baseline start / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI22,Heart disease,r11hearte,0 scores 0 and 1 scores 1.
+HRS,11,2012,Baseline start / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI23,Stroke,r11stroke,0 scores 0 and 1 scores 1.
+HRS,11,2012,Baseline start / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI24,Arthritis,r11arthre,0 scores 0 and 1 scores 1.
+HRS,11,2012,Baseline start / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI25,Depressed mood,r11depres,0 scores 0 and 1 scores 1.
+HRS,11,2012,Baseline start / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI26,Everything felt like an effort,r11effort,0 scores 0 and 1 scores 1.
+HRS,11,2012,Baseline start / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI27,Restless sleep,r11sleepr,0 scores 0 and 1 scores 1.
+HRS,11,2012,Baseline start / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI28,Unhappiness,r11whappy,Reverse the positive item. 0 scores 1 and 1 scores 0.
+HRS,11,2012,Baseline start / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI29,Lack of enjoyment,r11enlife,Reverse the positive item. 0 scores 1 and 1 scores 0.
+HRS,11,2012,Baseline start / History,RAND HRS Longitudinal File 1992–2022 v2,Cognition,C1,Immediate recall,r11imrc,"Use the score from 0 to 10 inclusive. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 1.856740298669847, 2.724090346887739, 3.2442839431802915."
+HRS,11,2012,Baseline start / History,RAND HRS Longitudinal File 1992–2022 v2,Cognition,C2,Delayed recall,r11dlrc,"Use the score from 0 to 10 inclusive. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 0.24572494978879122, 1.2131248332275275, 1.7911863636661822."
+HRS,11,2012,Baseline start / History,RAND HRS Longitudinal File 1992–2022 v2,Cognition,C3,Date orientation,r11mo r11dy r11yr r11dw,"Sum correct responses for month, day of month, year and weekday. Require all parts. Each scores 0 or 1. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 2.1952126963213057, 2.7616368206192363, 2.889646192779873."
+HRS,11,2012,Baseline start / History,RAND HRS Longitudinal File 1992–2022 v2,State inputs,norms,Education for cognitive norms,raeduc,"1 maps to group 1, 2–4 to group 2 and 5 to group 3."
+HRS,11,2012,Baseline start / History,RAND HRS Longitudinal File 1992–2022 v2,State inputs,interview,Interview in this wave,inw11,Require 1 for a living state.
+HRS,11,2012,Baseline start / History,RAND HRS Longitudinal File 1992–2022 v2,Diagnostic exclusion,diagnosis,Alzheimer’s disease or dementia,r11alzhee r11demene,Require 0 for every listed field. A positive or missing value leaves the state unassigned.
+HRS,11,2012,Baseline start / History,Derived from the listed state inputs,State inputs,state,Living state,—,"Of 29 available deficits, require at least 24. Divide the sum by the valid count. Round to 12 decimal places. Frailty requires an index of at least 0.25. Require an education group and all three tests. Cognitive impairment requires at least two scores strictly below their cohort, wave and group means minus 1.5 standard deviations. State equals the frailty indicator plus twice the cognitive impairment indicator."
+HRS,11,2012,Baseline start / History,RAND HRS Longitudinal File 1992–2022 v2,Mortality,status,Interview status,r11iwstat,"At follow-up, codes 5 or 6 indicate death and override any living state."
+HRS,11,2012,Baseline start / History,RAND HRS Longitudinal File 1992–2022 v2,Mortality,year,Year of death,radyear,"If no living state is available and the year of death is at or before the nominal interval end year, assign death."
+HRS,11,2012,Baseline start / History,HRS leave-behind questionnaire,Engagement,soc,Social participation,nlb001c nlb001d nlb001f nlb001g,"Require codes 1–7 on all four items covering volunteering, charity work, a sport or social club and a nonreligious organization. Code 1 if any frequency is 1–5 (at least monthly), otherwise 0."
+HRS,11,2012,Baseline start / History,Harmonized HRS D,Engagement,dig,Digital or remote contact,r11email,"The core question nw303 covers regular internet use for email or other purposes. In the harmonized field, keep 1 for yes and 0 for no."
+HRS,11,2012,Baseline start / History,RAND HRS Longitudinal File 1992–2022 v2,Covariates,age,Age in years,r11agey_e,Use recorded start age.
+HRS,11,2012,Baseline start / History,RAND HRS Longitudinal File 1992–2022 v2,Covariates,sex,Sex,rasex,Subtract 1. Codes 1 and 2 become 0 and 1.
+HRS,11,2012,Baseline start / History,Harmonized HRS D,Covariates,edu,Educational attainment,raeducl,"Retain only codes 1, 2 and 3."
+HRS,11,2012,Baseline start / History,RAND HRS Longitudinal File 1992–2022 v2,Covariates,marital,Married or partnered,r11mstat,"1, 2 or 3 becomes 1. 4, 5, 7 or 8 becomes 0."
+HRS,11,2012,Baseline start / History,RAND HRS Longitudinal File 1992–2022 v2,Covariates,income_q,Household income quartile,h11itot,"Remove negative values. Use quartiles 1–4 of nonmissing income across the matched cohort at this wave before age, country and state restrictions. Include boundary ties in the lower quartile."
+HRS,11,2012,Baseline start / History,RAND HRS Longitudinal File 1992–2022 v2,Covariates,emp,Employment,r11lbrf,"Code 1 for nonworking (3, 6, 7), 2 for working (1, 2) and 3 for retired (4, 5)."
+HRS,11,2012,Baseline start / History,RAND HRS Longitudinal File 1992–2022 v2,Covariates,smoke,Smoking,r11smokev r11smoken,"In order, assign 3 for current = 1, 2 for ever = 1 and current = 0, then 1 for ever = 0."
+HRS,11,2012,Baseline start / History,RAND HRS Longitudinal File 1992–2022 v2,Covariates,drink,Alcohol use,r11drink,Retain the wave-specific nonnegative code.
+HRS,11,2012,Baseline start / History,RAND HRS Longitudinal File 1992–2022 v2,Covariates,pa,Physical activity,r11vgactx r11mdactx,Score 1 if either vigorous or moderate activity has code 1–4. Otherwise score 0 if either has code 5. Leave other cases missing.
+HRS,11,2012,Baseline start / History,RAND HRS Longitudinal File 1992–2022 v2,Covariates,bmi_cat,Body mass index category,r11bmi,"Accept 10–80 kg/m². Assign 1 below 25, 2 from 25 to below 30, and 3 from 30 upwards."
+HRS,11,2012,Baseline start / History,RAND HRS Longitudinal File 1992–2022 v2,Covariates,ncd,Chronic disease,r11conde,Keep zero as 0 and cap the count at 1.
+HRS,11,2012,Baseline start / History,RAND HRS Longitudinal File 1992–2022 v2,Covariates,lonely,Loneliness,r11lblonely3,1 becomes 0 and values above 1 become 1. Exclude values below 1.
+HRS,12,2014,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI01,Self-rated health,r12shlt,"Codes 1, 2, 3, 4, 5 score 0, 0.25, 0.50, 0.75, 1 respectively."
+HRS,12,2014,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI02,Difficulty dressing,r12dressa,0 scores 0. Both 1 and 2 score 1.
+HRS,12,2014,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI03,Difficulty bathing,r12batha,0 scores 0. Both 1 and 2 score 1.
+HRS,12,2014,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI04,Difficulty eating,r12eata,0 scores 0. Both 1 and 2 score 1.
+HRS,12,2014,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI05,Difficulty getting into or out of bed,r12beda,0 scores 0. Both 1 and 2 score 1.
+HRS,12,2014,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI06,Difficulty using the toilet,r12toilta,0 scores 0. Both 1 and 2 score 1.
+HRS,12,2014,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI07,Difficulty managing money,r12moneya,0 scores 0. Both 1 and 2 score 1.
+HRS,12,2014,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI08,Difficulty taking medicines,r12medsa,0 scores 0. Both 1 and 2 score 1.
+HRS,12,2014,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI09,Difficulty shopping,r12shopa,0 scores 0. Both 1 and 2 score 1.
+HRS,12,2014,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI10,Difficulty preparing a meal,r12mealsa,0 scores 0. Both 1 and 2 score 1.
+HRS,12,2014,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI11,Difficulty walking,r12walk1a,0 scores 0. Both 1 and 2 score 1.
+HRS,12,2014,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI12,Difficulty rising from a chair,r12chaira,0 scores 0. Both 1 and 2 score 1.
+HRS,12,2014,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI13,Difficulty climbing several flights of stairs,r12climsa,0 scores 0. Both 1 and 2 score 1.
+HRS,12,2014,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI14,Difficulty stooping or kneeling,r12stoopa,0 scores 0. Both 1 and 2 score 1.
+HRS,12,2014,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI15,Difficulty lifting or carrying,r12lifta,0 scores 0. Both 1 and 2 score 1.
+HRS,12,2014,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI16,Difficulty picking up a coin,r12dimea,0 scores 0. Both 1 and 2 score 1.
+HRS,12,2014,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI17,Difficulty raising arms,r12armsa,0 scores 0. Both 1 and 2 score 1.
+HRS,12,2014,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI18,Hypertension,r12hibpe,0 scores 0 and 1 scores 1.
+HRS,12,2014,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI19,Diabetes,r12diabe,0 scores 0 and 1 scores 1.
+HRS,12,2014,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI20,Cancer,r12cancre,0 scores 0 and 1 scores 1.
+HRS,12,2014,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI21,Lung disease,r12lunge,0 scores 0 and 1 scores 1.
+HRS,12,2014,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI22,Heart disease,r12hearte,0 scores 0 and 1 scores 1.
+HRS,12,2014,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI23,Stroke,r12stroke,0 scores 0 and 1 scores 1.
+HRS,12,2014,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI24,Arthritis,r12arthre,0 scores 0 and 1 scores 1.
+HRS,12,2014,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI25,Depressed mood,r12depres,0 scores 0 and 1 scores 1.
+HRS,12,2014,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI26,Everything felt like an effort,r12effort,0 scores 0 and 1 scores 1.
+HRS,12,2014,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI27,Restless sleep,r12sleepr,0 scores 0 and 1 scores 1.
+HRS,12,2014,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI28,Unhappiness,r12whappy,Reverse the positive item. 0 scores 1 and 1 scores 0.
+HRS,12,2014,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI29,Lack of enjoyment,r12enlife,Reverse the positive item. 0 scores 1 and 1 scores 0.
+HRS,12,2014,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Cognition,C1,Immediate recall,r12imrc,"Use the score from 0 to 10 inclusive. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 1.696683548080716, 2.6925192910292632, 3.267896227189325."
+HRS,12,2014,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Cognition,C2,Delayed recall,r12dlrc,"Use the score from 0 to 10 inclusive. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 0.1789579055050452, 1.2299957029423858, 1.8747196798297523."
+HRS,12,2014,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Cognition,C3,Date orientation,r12mo r12dy r12yr r12dw,"Sum correct responses for month, day of month, year and weekday. Require all parts. Each scores 0 or 1. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 2.1541617908436885, 2.7286815072370763, 2.8979598747945143."
+HRS,12,2014,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,State inputs,norms,Education for cognitive norms,raeduc,"1 maps to group 1, 2–4 to group 2 and 5 to group 3."
+HRS,12,2014,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,State inputs,interview,Interview in this wave,inw12,Require 1 for a living state.
+HRS,12,2014,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Diagnostic exclusion,diagnosis,Alzheimer’s disease or dementia,r12alzhee r12demene,Require 0 for every listed field. A positive or missing value leaves the state unassigned.
+HRS,12,2014,Start / Follow-up / History,Derived from the listed state inputs,State inputs,state,Living state,—,"Of 29 available deficits, require at least 24. Divide the sum by the valid count. Round to 12 decimal places. Frailty requires an index of at least 0.25. Require an education group and all three tests. Cognitive impairment requires at least two scores strictly below their cohort, wave and group means minus 1.5 standard deviations. State equals the frailty indicator plus twice the cognitive impairment indicator."
+HRS,12,2014,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Mortality,status,Interview status,r12iwstat,"At follow-up, codes 5 or 6 indicate death and override any living state."
+HRS,12,2014,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Mortality,year,Year of death,radyear,"If no living state is available and the year of death is at or before the nominal interval end year, assign death."
+HRS,12,2014,Start / Follow-up / History,HRS leave-behind questionnaire,Engagement,soc,Social participation,olb001c olb001d olb001f olb001g,"Require codes 1–7 on all four items covering volunteering, charity work, a sport or social club and a nonreligious organization. Code 1 if any frequency is 1–5 (at least monthly), otherwise 0."
+HRS,12,2014,Start / Follow-up / History,Harmonized HRS D,Engagement,dig,Digital or remote contact,r12email,"The core question ow303 covers regular internet use for email or other purposes. In the harmonized field, keep 1 for yes and 0 for no."
+HRS,12,2014,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Covariates,age,Age in years,r12agey_e r11agey_e,"Use recorded start age. If missing, use baseline age plus 2 years."
+HRS,12,2014,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Covariates,sex,Sex,rasex,Subtract 1. Codes 1 and 2 become 0 and 1.
+HRS,12,2014,Start / Follow-up / History,Harmonized HRS D,Covariates,edu,Educational attainment,raeducl,"Retain only codes 1, 2 and 3."
+HRS,12,2014,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Covariates,marital,Married or partnered,r12mstat,"1, 2 or 3 becomes 1. 4, 5, 7 or 8 becomes 0."
+HRS,12,2014,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Covariates,income_q,Household income quartile,h12itot,"Remove negative values. Use quartiles 1–4 of nonmissing income across the matched cohort at this wave before age, country and state restrictions. Include boundary ties in the lower quartile."
+HRS,12,2014,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Covariates,emp,Employment,r12lbrf,"Code 1 for nonworking (3, 6, 7), 2 for working (1, 2) and 3 for retired (4, 5)."
+HRS,12,2014,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Covariates,smoke,Smoking,r12smokev r12smoken,"In order, assign 3 for current = 1, 2 for ever = 1 and current = 0, then 1 for ever = 0."
+HRS,12,2014,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Covariates,drink,Alcohol use,r12drink,Retain the wave-specific nonnegative code.
+HRS,12,2014,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Covariates,pa,Physical activity,r12vgactx r12mdactx,Score 1 if either vigorous or moderate activity has code 1–4. Otherwise score 0 if either has code 5. Leave other cases missing.
+HRS,12,2014,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Covariates,bmi_cat,Body mass index category,r12bmi,"Accept 10–80 kg/m². Assign 1 below 25, 2 from 25 to below 30, and 3 from 30 upwards."
+HRS,12,2014,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Covariates,ncd,Chronic disease,r12conde,Keep zero as 0 and cap the count at 1.
+HRS,12,2014,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Covariates,lonely,Loneliness,r12lblonely3,1 becomes 0 and values above 1 become 1. Exclude values below 1.
+HRS,13,2016,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI01,Self-rated health,r13shlt,"Codes 1, 2, 3, 4, 5 score 0, 0.25, 0.50, 0.75, 1 respectively."
+HRS,13,2016,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI02,Difficulty dressing,r13dressa,0 scores 0. Both 1 and 2 score 1.
+HRS,13,2016,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI03,Difficulty bathing,r13batha,0 scores 0. Both 1 and 2 score 1.
+HRS,13,2016,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI04,Difficulty eating,r13eata,0 scores 0. Both 1 and 2 score 1.
+HRS,13,2016,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI05,Difficulty getting into or out of bed,r13beda,0 scores 0. Both 1 and 2 score 1.
+HRS,13,2016,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI06,Difficulty using the toilet,r13toilta,0 scores 0. Both 1 and 2 score 1.
+HRS,13,2016,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI07,Difficulty managing money,r13moneya,0 scores 0. Both 1 and 2 score 1.
+HRS,13,2016,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI08,Difficulty taking medicines,r13medsa,0 scores 0. Both 1 and 2 score 1.
+HRS,13,2016,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI09,Difficulty shopping,r13shopa,0 scores 0. Both 1 and 2 score 1.
+HRS,13,2016,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI10,Difficulty preparing a meal,r13mealsa,0 scores 0. Both 1 and 2 score 1.
+HRS,13,2016,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI11,Difficulty walking,r13walk1a,0 scores 0. Both 1 and 2 score 1.
+HRS,13,2016,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI12,Difficulty rising from a chair,r13chaira,0 scores 0. Both 1 and 2 score 1.
+HRS,13,2016,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI13,Difficulty climbing several flights of stairs,r13climsa,0 scores 0. Both 1 and 2 score 1.
+HRS,13,2016,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI14,Difficulty stooping or kneeling,r13stoopa,0 scores 0. Both 1 and 2 score 1.
+HRS,13,2016,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI15,Difficulty lifting or carrying,r13lifta,0 scores 0. Both 1 and 2 score 1.
+HRS,13,2016,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI16,Difficulty picking up a coin,r13dimea,0 scores 0. Both 1 and 2 score 1.
+HRS,13,2016,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI17,Difficulty raising arms,r13armsa,0 scores 0. Both 1 and 2 score 1.
+HRS,13,2016,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI18,Hypertension,r13hibpe,0 scores 0 and 1 scores 1.
+HRS,13,2016,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI19,Diabetes,r13diabe,0 scores 0 and 1 scores 1.
+HRS,13,2016,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI20,Cancer,r13cancre,0 scores 0 and 1 scores 1.
+HRS,13,2016,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI21,Lung disease,r13lunge,0 scores 0 and 1 scores 1.
+HRS,13,2016,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI22,Heart disease,r13hearte,0 scores 0 and 1 scores 1.
+HRS,13,2016,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI23,Stroke,r13stroke,0 scores 0 and 1 scores 1.
+HRS,13,2016,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI24,Arthritis,r13arthre,0 scores 0 and 1 scores 1.
+HRS,13,2016,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI25,Depressed mood,r13depres,0 scores 0 and 1 scores 1.
+HRS,13,2016,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI26,Everything felt like an effort,r13effort,0 scores 0 and 1 scores 1.
+HRS,13,2016,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI27,Restless sleep,r13sleepr,0 scores 0 and 1 scores 1.
+HRS,13,2016,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI28,Unhappiness,r13whappy,Reverse the positive item. 0 scores 1 and 1 scores 0.
+HRS,13,2016,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI29,Lack of enjoyment,r13enlife,Reverse the positive item. 0 scores 1 and 1 scores 0.
+HRS,13,2016,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Cognition,C1,Immediate recall,r13imrc,"Use the score from 0 to 10 inclusive. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 1.9965087016132328, 2.8812649251717413, 3.5485560242540073."
+HRS,13,2016,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Cognition,C2,Delayed recall,r13dlrc,"Use the score from 0 to 10 inclusive. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 0.4775976239039168, 1.3552620347619961, 2.1516746400356936."
+HRS,13,2016,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Cognition,C3,Date orientation,r13mo r13dy r13yr r13dw,"Sum correct responses for month, day of month, year and weekday. Require all parts. Each scores 0 or 1. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 2.313750370483143, 2.824466549969481, 3.0409528595003197."
+HRS,13,2016,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,State inputs,norms,Education for cognitive norms,raeduc,"1 maps to group 1, 2–4 to group 2 and 5 to group 3."
+HRS,13,2016,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,State inputs,interview,Interview in this wave,inw13,Require 1 for a living state.
+HRS,13,2016,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Diagnostic exclusion,diagnosis,Alzheimer’s disease or dementia,r13alzhee r13demene,Require 0 for every listed field. A positive or missing value leaves the state unassigned.
+HRS,13,2016,Start / Follow-up / History,Derived from the listed state inputs,State inputs,state,Living state,—,"Of 29 available deficits, require at least 24. Divide the sum by the valid count. Round to 12 decimal places. Frailty requires an index of at least 0.25. Require an education group and all three tests. Cognitive impairment requires at least two scores strictly below their cohort, wave and group means minus 1.5 standard deviations. State equals the frailty indicator plus twice the cognitive impairment indicator."
+HRS,13,2016,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Mortality,status,Interview status,r13iwstat,"At follow-up, codes 5 or 6 indicate death and override any living state."
+HRS,13,2016,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Mortality,year,Year of death,radyear,"If no living state is available and the year of death is at or before the nominal interval end year, assign death."
+HRS,13,2016,Start / Follow-up / History,HRS leave-behind questionnaire,Engagement,soc,Social participation,plb001c plb001d plb001f plb001g,"Require codes 1–7 on all four items covering volunteering, charity work, a sport or social club and a nonreligious organization. Code 1 if any frequency is 1–5 (at least monthly), otherwise 0."
+HRS,13,2016,Start / Follow-up / History,Harmonized HRS D,Engagement,dig,Digital or remote contact,r13email,"The core question pw303 covers regular internet use for email or other purposes. In the harmonized field, keep 1 for yes and 0 for no."
+HRS,13,2016,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Covariates,age,Age in years,r13agey_e r11agey_e,"Use recorded start age. If missing, use baseline age plus 4 years."
+HRS,13,2016,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Covariates,sex,Sex,rasex,Subtract 1. Codes 1 and 2 become 0 and 1.
+HRS,13,2016,Start / Follow-up / History,Harmonized HRS D,Covariates,edu,Educational attainment,raeducl,"Retain only codes 1, 2 and 3."
+HRS,13,2016,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Covariates,marital,Married or partnered,r13mstat,"1, 2 or 3 becomes 1. 4, 5, 7 or 8 becomes 0."
+HRS,13,2016,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Covariates,income_q,Household income quartile,h13itot,"Remove negative values. Use quartiles 1–4 of nonmissing income across the matched cohort at this wave before age, country and state restrictions. Include boundary ties in the lower quartile."
+HRS,13,2016,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Covariates,emp,Employment,r13lbrf,"Code 1 for nonworking (3, 6, 7), 2 for working (1, 2) and 3 for retired (4, 5)."
+HRS,13,2016,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Covariates,smoke,Smoking,r13smokev r13smoken,"In order, assign 3 for current = 1, 2 for ever = 1 and current = 0, then 1 for ever = 0."
+HRS,13,2016,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Covariates,drink,Alcohol use,r13drink,Retain the wave-specific nonnegative code.
+HRS,13,2016,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Covariates,pa,Physical activity,r13vgactx r13mdactx,Score 1 if either vigorous or moderate activity has code 1–4. Otherwise score 0 if either has code 5. Leave other cases missing.
+HRS,13,2016,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Covariates,bmi_cat,Body mass index category,r13bmi,"Accept 10–80 kg/m². Assign 1 below 25, 2 from 25 to below 30, and 3 from 30 upwards."
+HRS,13,2016,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Covariates,ncd,Chronic disease,r13conde,Keep zero as 0 and cap the count at 1.
+HRS,13,2016,Start / Follow-up / History,RAND HRS Longitudinal File 1992–2022 v2,Covariates,lonely,Loneliness,r13lblonely3,1 becomes 0 and values above 1 become 1. Exclude values below 1.
+HRS,14,2018,Start / Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI01,Self-rated health,r14shlt,"Codes 1, 2, 3, 4, 5 score 0, 0.25, 0.50, 0.75, 1 respectively."
+HRS,14,2018,Start / Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI02,Difficulty dressing,r14dressa,0 scores 0. Both 1 and 2 score 1.
+HRS,14,2018,Start / Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI03,Difficulty bathing,r14batha,0 scores 0. Both 1 and 2 score 1.
+HRS,14,2018,Start / Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI04,Difficulty eating,r14eata,0 scores 0. Both 1 and 2 score 1.
+HRS,14,2018,Start / Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI05,Difficulty getting into or out of bed,r14beda,0 scores 0. Both 1 and 2 score 1.
+HRS,14,2018,Start / Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI06,Difficulty using the toilet,r14toilta,0 scores 0. Both 1 and 2 score 1.
+HRS,14,2018,Start / Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI07,Difficulty managing money,r14moneya,0 scores 0. Both 1 and 2 score 1.
+HRS,14,2018,Start / Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI08,Difficulty taking medicines,r14medsa,0 scores 0. Both 1 and 2 score 1.
+HRS,14,2018,Start / Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI09,Difficulty shopping,r14shopa,0 scores 0. Both 1 and 2 score 1.
+HRS,14,2018,Start / Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI10,Difficulty preparing a meal,r14mealsa,0 scores 0. Both 1 and 2 score 1.
+HRS,14,2018,Start / Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI11,Difficulty walking,r14walk1a,0 scores 0. Both 1 and 2 score 1.
+HRS,14,2018,Start / Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI12,Difficulty rising from a chair,r14chaira,0 scores 0. Both 1 and 2 score 1.
+HRS,14,2018,Start / Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI13,Difficulty climbing several flights of stairs,r14climsa,0 scores 0. Both 1 and 2 score 1.
+HRS,14,2018,Start / Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI14,Difficulty stooping or kneeling,r14stoopa,0 scores 0. Both 1 and 2 score 1.
+HRS,14,2018,Start / Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI15,Difficulty lifting or carrying,r14lifta,0 scores 0. Both 1 and 2 score 1.
+HRS,14,2018,Start / Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI16,Difficulty picking up a coin,r14dimea,0 scores 0. Both 1 and 2 score 1.
+HRS,14,2018,Start / Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI17,Difficulty raising arms,r14armsa,0 scores 0. Both 1 and 2 score 1.
+HRS,14,2018,Start / Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI18,Hypertension,r14hibpe,0 scores 0 and 1 scores 1.
+HRS,14,2018,Start / Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI19,Diabetes,r14diabe,0 scores 0 and 1 scores 1.
+HRS,14,2018,Start / Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI20,Cancer,r14cancre,0 scores 0 and 1 scores 1.
+HRS,14,2018,Start / Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI21,Lung disease,r14lunge,0 scores 0 and 1 scores 1.
+HRS,14,2018,Start / Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI22,Heart disease,r14hearte,0 scores 0 and 1 scores 1.
+HRS,14,2018,Start / Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI23,Stroke,r14stroke,0 scores 0 and 1 scores 1.
+HRS,14,2018,Start / Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI24,Arthritis,r14arthre,0 scores 0 and 1 scores 1.
+HRS,14,2018,Start / Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI25,Depressed mood,r14depres,0 scores 0 and 1 scores 1.
+HRS,14,2018,Start / Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI26,Everything felt like an effort,r14effort,0 scores 0 and 1 scores 1.
+HRS,14,2018,Start / Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI27,Restless sleep,r14sleepr,0 scores 0 and 1 scores 1.
+HRS,14,2018,Start / Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI28,Unhappiness,r14whappy,Reverse the positive item. 0 scores 1 and 1 scores 0.
+HRS,14,2018,Start / Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI29,Lack of enjoyment,r14enlife,Reverse the positive item. 0 scores 1 and 1 scores 0.
+HRS,14,2018,Start / Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Cognition,C1,Immediate recall,r14imrcp,"Use the score from 0 to 10 inclusive. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 2.1556932116676704, 2.8530446829047675, 3.4339746323448996."
+HRS,14,2018,Start / Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Cognition,C2,Delayed recall,r14dlrcp,"Use the score from 0 to 10 inclusive. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 0.45517536405230175, 1.2495096957621783, 2.042875069746687."
+HRS,14,2018,Start / Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Cognition,C3,Date orientation,r14mop r14dyp r14yrp r14dwp,"Sum correct responses for month, day of month, year and weekday. Require all parts. Each scores 0 or 1. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 2.1861849094456147, 2.7026035602098295, 2.8701481582823565."
+HRS,14,2018,Start / Follow-up,RAND HRS Longitudinal File 1992–2022 v2,State inputs,norms,Education for cognitive norms,raeduc,"1 maps to group 1, 2–4 to group 2 and 5 to group 3."
+HRS,14,2018,Start / Follow-up,RAND HRS Longitudinal File 1992–2022 v2,State inputs,interview,Interview in this wave,inw14,Require 1 for a living state.
+HRS,14,2018,Start / Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Diagnostic exclusion,diagnosis,Alzheimer’s disease or dementia,r14alzhee r14demene,Require 0 for every listed field. A positive or missing value leaves the state unassigned.
+HRS,14,2018,Start / Follow-up,Derived from the listed state inputs,State inputs,state,Living state,—,"Of 29 available deficits, require at least 24. Divide the sum by the valid count. Round to 12 decimal places. Frailty requires an index of at least 0.25. Require an education group and all three tests. Cognitive impairment requires at least two scores strictly below their cohort, wave and group means minus 1.5 standard deviations. State equals the frailty indicator plus twice the cognitive impairment indicator."
+HRS,14,2018,Start / Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Mortality,status,Interview status,r14iwstat,"At follow-up, codes 5 or 6 indicate death and override any living state."
+HRS,14,2018,Start / Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Mortality,year,Year of death,radyear,"If no living state is available and the year of death is at or before the nominal interval end year, assign death."
+HRS,14,2018,Start / Follow-up,HRS leave-behind questionnaire,Engagement,soc,Social participation,qlb001c qlb001d qlb001f qlb001g,"Require codes 1–7 on all four items covering volunteering, charity work, a sport or social club and a nonreligious organization. Code 1 if any frequency is 1–5 (at least monthly), otherwise 0."
+HRS,14,2018,Start / Follow-up,Harmonized HRS D,Engagement,dig,Digital or remote contact,r14email,"The core question qw303 covers regular internet use for email or other purposes. In the harmonized field, keep 1 for yes and 0 for no."
+HRS,14,2018,Start / Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Covariates,age,Age in years,r14agey_e r11agey_e,"Use recorded start age. If missing, use baseline age plus 6 years."
+HRS,14,2018,Start / Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Covariates,sex,Sex,rasex,Subtract 1. Codes 1 and 2 become 0 and 1.
+HRS,14,2018,Start / Follow-up,Harmonized HRS D,Covariates,edu,Educational attainment,raeducl,"Retain only codes 1, 2 and 3."
+HRS,14,2018,Start / Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Covariates,marital,Married or partnered,r14mstat,"1, 2 or 3 becomes 1. 4, 5, 7 or 8 becomes 0."
+HRS,14,2018,Start / Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Covariates,income_q,Household income quartile,h14itot,"Remove negative values. Use quartiles 1–4 of nonmissing income across the matched cohort at this wave before age, country and state restrictions. Include boundary ties in the lower quartile."
+HRS,14,2018,Start / Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Covariates,emp,Employment,r14lbrf,"Code 1 for nonworking (3, 6, 7), 2 for working (1, 2) and 3 for retired (4, 5)."
+HRS,14,2018,Start / Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Covariates,smoke,Smoking,r14smokev r14smoken,"In order, assign 3 for current = 1, 2 for ever = 1 and current = 0, then 1 for ever = 0."
+HRS,14,2018,Start / Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Covariates,drink,Alcohol use,r14drink,Retain the wave-specific nonnegative code.
+HRS,14,2018,Start / Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Covariates,pa,Physical activity,r14vgactx r14mdactx,Score 1 if either vigorous or moderate activity has code 1–4. Otherwise score 0 if either has code 5. Leave other cases missing.
+HRS,14,2018,Start / Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Covariates,bmi_cat,Body mass index category,r14bmi,"Accept 10–80 kg/m². Assign 1 below 25, 2 from 25 to below 30, and 3 from 30 upwards."
+HRS,14,2018,Start / Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Covariates,ncd,Chronic disease,r14conde,Keep zero as 0 and cap the count at 1.
+HRS,14,2018,Start / Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Covariates,lonely,Loneliness,r14lblonely3,1 becomes 0 and values above 1 become 1. Exclude values below 1.
+HRS,15,2020,Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI01,Self-rated health,r15shlt,"Codes 1, 2, 3, 4, 5 score 0, 0.25, 0.50, 0.75, 1 respectively."
+HRS,15,2020,Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI02,Difficulty dressing,r15dressa,0 scores 0. Both 1 and 2 score 1.
+HRS,15,2020,Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI03,Difficulty bathing,r15batha,0 scores 0. Both 1 and 2 score 1.
+HRS,15,2020,Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI04,Difficulty eating,r15eata,0 scores 0. Both 1 and 2 score 1.
+HRS,15,2020,Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI05,Difficulty getting into or out of bed,r15beda,0 scores 0. Both 1 and 2 score 1.
+HRS,15,2020,Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI06,Difficulty using the toilet,r15toilta,0 scores 0. Both 1 and 2 score 1.
+HRS,15,2020,Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI07,Difficulty managing money,r15moneya,0 scores 0. Both 1 and 2 score 1.
+HRS,15,2020,Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI08,Difficulty taking medicines,r15medsa,0 scores 0. Both 1 and 2 score 1.
+HRS,15,2020,Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI09,Difficulty shopping,r15shopa,0 scores 0. Both 1 and 2 score 1.
+HRS,15,2020,Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI10,Difficulty preparing a meal,r15mealsa,0 scores 0. Both 1 and 2 score 1.
+HRS,15,2020,Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI11,Difficulty walking,r15walk1a,0 scores 0. Both 1 and 2 score 1.
+HRS,15,2020,Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI12,Difficulty rising from a chair,r15chaira,0 scores 0. Both 1 and 2 score 1.
+HRS,15,2020,Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI13,Difficulty climbing several flights of stairs,r15climsa,0 scores 0. Both 1 and 2 score 1.
+HRS,15,2020,Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI14,Difficulty stooping or kneeling,r15stoopa,0 scores 0. Both 1 and 2 score 1.
+HRS,15,2020,Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI15,Difficulty lifting or carrying,r15lifta,0 scores 0. Both 1 and 2 score 1.
+HRS,15,2020,Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI16,Difficulty picking up a coin,r15dimea,0 scores 0. Both 1 and 2 score 1.
+HRS,15,2020,Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI17,Difficulty raising arms,r15armsa,0 scores 0. Both 1 and 2 score 1.
+HRS,15,2020,Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI18,Hypertension,r15hibpe,0 scores 0 and 1 scores 1.
+HRS,15,2020,Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI19,Diabetes,r15diabe,0 scores 0 and 1 scores 1.
+HRS,15,2020,Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI20,Cancer,r15cancre,0 scores 0 and 1 scores 1.
+HRS,15,2020,Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI21,Lung disease,r15lunge,0 scores 0 and 1 scores 1.
+HRS,15,2020,Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI22,Heart disease,r15hearte,0 scores 0 and 1 scores 1.
+HRS,15,2020,Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI23,Stroke,r15stroke,0 scores 0 and 1 scores 1.
+HRS,15,2020,Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI24,Arthritis,r15arthre,0 scores 0 and 1 scores 1.
+HRS,15,2020,Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI25,Depressed mood,r15depres,0 scores 0 and 1 scores 1.
+HRS,15,2020,Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI26,Everything felt like an effort,r15effort,0 scores 0 and 1 scores 1.
+HRS,15,2020,Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI27,Restless sleep,r15sleepr,0 scores 0 and 1 scores 1.
+HRS,15,2020,Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI28,Unhappiness,r15whappy,Reverse the positive item. 0 scores 1 and 1 scores 0.
+HRS,15,2020,Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Frailty index,FI29,Lack of enjoyment,r15enlife,Reverse the positive item. 0 scores 1 and 1 scores 0.
+HRS,15,2020,Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Cognition,C1,Immediate recall,r15imrcp,"Use the score from 0 to 10 inclusive. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 1.783468036407176, 2.6086540258949054, 3.1176683645166605."
+HRS,15,2020,Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Cognition,C2,Delayed recall,r15dlrcp,"Use the score from 0 to 10 inclusive. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 0.22060028499244444, 1.1785550048324334, 1.8690495471831223."
+HRS,15,2020,Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Cognition,C3,Date orientation,r15mop r15dyp r15yrp r15dwp,"Sum correct responses for month, day of month, year and weekday. Require all parts. Each scores 0 or 1. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 2.3829310645318236, 2.809327233857356, 3.0225242634568126."
+HRS,15,2020,Follow-up,RAND HRS Longitudinal File 1992–2022 v2,State inputs,norms,Education for cognitive norms,raeduc,"1 maps to group 1, 2–4 to group 2 and 5 to group 3."
+HRS,15,2020,Follow-up,RAND HRS Longitudinal File 1992–2022 v2,State inputs,interview,Interview in this wave,inw15,Require 1 for a living state.
+HRS,15,2020,Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Diagnostic exclusion,diagnosis,Alzheimer’s disease or dementia,r15alzhee r15demene,Require 0 for every listed field. A positive or missing value leaves the state unassigned.
+HRS,15,2020,Follow-up,Derived from the listed state inputs,State inputs,state,Living state,—,"Of 29 available deficits, require at least 24. Divide the sum by the valid count. Round to 12 decimal places. Frailty requires an index of at least 0.25. Require an education group and all three tests. Cognitive impairment requires at least two scores strictly below their cohort, wave and group means minus 1.5 standard deviations. State equals the frailty indicator plus twice the cognitive impairment indicator."
+HRS,15,2020,Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Mortality,status,Interview status,r15iwstat,"At follow-up, codes 5 or 6 indicate death and override any living state."
+HRS,15,2020,Follow-up,RAND HRS Longitudinal File 1992–2022 v2,Mortality,year,Year of death,radyear,"If no living state is available and the year of death is at or before the nominal interval end year, assign death."
+SHARE,5,2013,History,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI01,Self-rated health,r5shlt,"Codes 1, 2, 3, 4, 5 score 0, 0.25, 0.50, 0.75, 1 respectively."
+SHARE,5,2013,History,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI02,Difficulty dressing,r5dressa,0 scores 0 and 1 scores 1.
+SHARE,5,2013,History,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI03,Difficulty bathing,r5batha,0 scores 0 and 1 scores 1.
+SHARE,5,2013,History,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI04,Difficulty eating,r5eata,0 scores 0 and 1 scores 1.
+SHARE,5,2013,History,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI05,Difficulty getting into or out of bed,r5beda,0 scores 0 and 1 scores 1.
+SHARE,5,2013,History,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI06,Difficulty using the toilet,r5toilta,0 scores 0 and 1 scores 1.
+SHARE,5,2013,History,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI07,Difficulty managing money,r5moneya,0 scores 0 and 1 scores 1.
+SHARE,5,2013,History,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI08,Difficulty taking medicines,r5medsa,0 scores 0 and 1 scores 1.
+SHARE,5,2013,History,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI09,Difficulty shopping,r5shopa,0 scores 0 and 1 scores 1.
+SHARE,5,2013,History,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI10,Difficulty preparing a meal,r5mealsa,0 scores 0 and 1 scores 1.
+SHARE,5,2013,History,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI11,Difficulty walking,r5walk100a,0 scores 0 and 1 scores 1.
+SHARE,5,2013,History,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI12,Difficulty rising from a chair,r5chaira,0 scores 0 and 1 scores 1.
+SHARE,5,2013,History,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI13,Difficulty climbing several flights of stairs,r5climsa,0 scores 0 and 1 scores 1.
+SHARE,5,2013,History,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI14,Difficulty stooping or kneeling,r5stoopa,0 scores 0 and 1 scores 1.
+SHARE,5,2013,History,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI15,Difficulty lifting or carrying,r5lifta,0 scores 0 and 1 scores 1.
+SHARE,5,2013,History,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI16,Difficulty picking up a coin,r5dimea,0 scores 0 and 1 scores 1.
+SHARE,5,2013,History,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI17,Difficulty raising arms,r5armsa,0 scores 0 and 1 scores 1.
+SHARE,5,2013,History,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI18,Hypertension,r5hibpe,0 scores 0 and 1 scores 1.
+SHARE,5,2013,History,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI19,Diabetes,r5diabe,0 scores 0 and 1 scores 1.
+SHARE,5,2013,History,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI20,Cancer,r5cancre,0 scores 0 and 1 scores 1.
+SHARE,5,2013,History,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI21,Lung disease,r5lunge,0 scores 0 and 1 scores 1.
+SHARE,5,2013,History,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI22,Heart disease,r5hearte,0 scores 0 and 1 scores 1.
+SHARE,5,2013,History,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI23,Stroke,r5stroke,0 scores 0 and 1 scores 1.
+SHARE,5,2013,History,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI24,Arthritis,r5arthre,0 scores 0 and 1 scores 1.
+SHARE,5,2013,History,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI25,Depressed mood,—,Unavailable in this definition. Exclude from the denominator.
+SHARE,5,2013,History,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI26,Everything felt like an effort,—,Unavailable in this definition. Exclude from the denominator.
+SHARE,5,2013,History,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI27,Restless sleep,—,Unavailable in this definition. Exclude from the denominator.
+SHARE,5,2013,History,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI28,Unhappiness,—,Unavailable in this definition. Exclude from the denominator.
+SHARE,5,2013,History,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI29,Lack of enjoyment,—,Unavailable in this definition. Exclude from the denominator.
+SHARE,5,2013,History,"Harmonized SHARE G, Release 9.0.0",Cognition,C1,Immediate recall,r5imrc,"Use the score from 0 to 10 inclusive. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 1.8595728953004675, 3.1537413991344345, 3.6579002892486874."
+SHARE,5,2013,History,"Harmonized SHARE G, Release 9.0.0",Cognition,C2,Delayed recall,r5dlrc,"Use the score from 0 to 10 inclusive. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 0.08858607070498481, 1.0459003798101874, 1.8493763840523738."
+SHARE,5,2013,History,"Harmonized SHARE G, Release 9.0.0",Cognition,C3,Date orientation,r5mo r5dy r5yr r5dw,"Sum correct responses for month, day of month, year and weekday. Require all parts. Each scores 0 or 1. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 3.0018098097333317, 3.283989909924555, 3.397310262712611."
+SHARE,5,2013,History,"Harmonized SHARE G, Release 9.0.0",State inputs,norms,Education for cognitive norms,raeducl,"Use groups 1, 2 and 3 as recorded."
+SHARE,5,2013,History,"Harmonized SHARE G, Release 9.0.0",State inputs,interview,Interview in this wave,inw5,Require 1 for a living state.
+SHARE,5,2013,History,"Harmonized SHARE G, Release 9.0.0",Diagnostic exclusion,diagnosis,Dementia or Parkinson’s disease,r5alzdeme r5parkine,Require 0 for every listed field. A positive or missing value leaves the state unassigned.
+SHARE,5,2013,History,Derived from the listed state inputs,State inputs,state,Living state,—,"Of 24 available deficits, require at least 24. Divide the sum by the valid count. Round to 12 decimal places. Frailty requires an index of at least 0.25. Require an education group and all three tests. Cognitive impairment requires at least two scores strictly below their cohort, wave and group means minus 1.5 standard deviations. State equals the frailty indicator plus twice the cognitive impairment indicator."
+SHARE,5,2013,History,"Harmonized SHARE G, Release 9.0.0",Engagement,soc,Social participation,r5socyr,Any social activity in the past year. Keep 1 for yes and 0 for no.
+SHARE,5,2013,History,"SHARE IT module, Release 9.0.0",Engagement,dig,Digital or remote contact,it004_,Internet use in the past seven days. Map 1 to 1 and 5 to 0.
+SHARE,6,2015,Baseline start / History fallback,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI01,Self-rated health,r6shlt,"Codes 1, 2, 3, 4, 5 score 0, 0.25, 0.50, 0.75, 1 respectively."
+SHARE,6,2015,Baseline start / History fallback,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI02,Difficulty dressing,r6dressa,0 scores 0 and 1 scores 1.
+SHARE,6,2015,Baseline start / History fallback,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI03,Difficulty bathing,r6batha,0 scores 0 and 1 scores 1.
+SHARE,6,2015,Baseline start / History fallback,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI04,Difficulty eating,r6eata,0 scores 0 and 1 scores 1.
+SHARE,6,2015,Baseline start / History fallback,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI05,Difficulty getting into or out of bed,r6beda,0 scores 0 and 1 scores 1.
+SHARE,6,2015,Baseline start / History fallback,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI06,Difficulty using the toilet,r6toilta,0 scores 0 and 1 scores 1.
+SHARE,6,2015,Baseline start / History fallback,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI07,Difficulty managing money,r6moneya,0 scores 0 and 1 scores 1.
+SHARE,6,2015,Baseline start / History fallback,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI08,Difficulty taking medicines,r6medsa,0 scores 0 and 1 scores 1.
+SHARE,6,2015,Baseline start / History fallback,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI09,Difficulty shopping,r6shopa,0 scores 0 and 1 scores 1.
+SHARE,6,2015,Baseline start / History fallback,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI10,Difficulty preparing a meal,r6mealsa,0 scores 0 and 1 scores 1.
+SHARE,6,2015,Baseline start / History fallback,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI11,Difficulty walking,r6walk100a,0 scores 0 and 1 scores 1.
+SHARE,6,2015,Baseline start / History fallback,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI12,Difficulty rising from a chair,r6chaira,0 scores 0 and 1 scores 1.
+SHARE,6,2015,Baseline start / History fallback,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI13,Difficulty climbing several flights of stairs,r6climsa,0 scores 0 and 1 scores 1.
+SHARE,6,2015,Baseline start / History fallback,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI14,Difficulty stooping or kneeling,r6stoopa,0 scores 0 and 1 scores 1.
+SHARE,6,2015,Baseline start / History fallback,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI15,Difficulty lifting or carrying,r6lifta,0 scores 0 and 1 scores 1.
+SHARE,6,2015,Baseline start / History fallback,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI16,Difficulty picking up a coin,r6dimea,0 scores 0 and 1 scores 1.
+SHARE,6,2015,Baseline start / History fallback,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI17,Difficulty raising arms,r6armsa,0 scores 0 and 1 scores 1.
+SHARE,6,2015,Baseline start / History fallback,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI18,Hypertension,r6hibpe,0 scores 0 and 1 scores 1.
+SHARE,6,2015,Baseline start / History fallback,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI19,Diabetes,r6diabe,0 scores 0 and 1 scores 1.
+SHARE,6,2015,Baseline start / History fallback,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI20,Cancer,r6cancre,0 scores 0 and 1 scores 1.
+SHARE,6,2015,Baseline start / History fallback,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI21,Lung disease,r6lunge,0 scores 0 and 1 scores 1.
+SHARE,6,2015,Baseline start / History fallback,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI22,Heart disease,r6hearte,0 scores 0 and 1 scores 1.
+SHARE,6,2015,Baseline start / History fallback,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI23,Stroke,r6stroke,0 scores 0 and 1 scores 1.
+SHARE,6,2015,Baseline start / History fallback,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI24,Arthritis,r6arthre,0 scores 0 and 1 scores 1.
+SHARE,6,2015,Baseline start / History fallback,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI25,Depressed mood,—,Unavailable in this definition. Exclude from the denominator.
+SHARE,6,2015,Baseline start / History fallback,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI26,Everything felt like an effort,—,Unavailable in this definition. Exclude from the denominator.
+SHARE,6,2015,Baseline start / History fallback,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI27,Restless sleep,—,Unavailable in this definition. Exclude from the denominator.
+SHARE,6,2015,Baseline start / History fallback,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI28,Unhappiness,—,Unavailable in this definition. Exclude from the denominator.
+SHARE,6,2015,Baseline start / History fallback,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI29,Lack of enjoyment,—,Unavailable in this definition. Exclude from the denominator.
+SHARE,6,2015,Baseline start / History fallback,"Harmonized SHARE G, Release 9.0.0",Cognition,C1,Immediate recall,r6imrc,"Use the score from 0 to 10 inclusive. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 2.0333934867291785, 3.2254876687427783, 3.7054287100385466."
+SHARE,6,2015,Baseline start / History fallback,"Harmonized SHARE G, Release 9.0.0",Cognition,C2,Delayed recall,r6dlrc,"Use the score from 0 to 10 inclusive. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 0.1346239511910059, 1.2121323821123418, 1.8719651985623367."
+SHARE,6,2015,Baseline start / History fallback,"Harmonized SHARE G, Release 9.0.0",Cognition,C3,Date orientation,r6mo r6dy r6yr r6dw,"Sum correct responses for month, day of month, year and weekday. Require all parts. Each scores 0 or 1. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 2.9809560496532557, 3.3418762733427894, 3.418652174725278."
+SHARE,6,2015,Baseline start / History fallback,"Harmonized SHARE G, Release 9.0.0",State inputs,norms,Education for cognitive norms,raeducl,"Use groups 1, 2 and 3 as recorded."
+SHARE,6,2015,Baseline start / History fallback,"Harmonized SHARE G, Release 9.0.0",State inputs,interview,Interview in this wave,inw6,Require 1 for a living state.
+SHARE,6,2015,Baseline start / History fallback,"Harmonized SHARE G, Release 9.0.0",Diagnostic exclusion,diagnosis,Dementia or Parkinson’s disease,r6alzdeme r6parkine,Require 0 for every listed field. A positive or missing value leaves the state unassigned.
+SHARE,6,2015,Baseline start / History fallback,Derived from the listed state inputs,State inputs,state,Living state,—,"Of 24 available deficits, require at least 24. Divide the sum by the valid count. Round to 12 decimal places. Frailty requires an index of at least 0.25. Require an education group and all three tests. Cognitive impairment requires at least two scores strictly below their cohort, wave and group means minus 1.5 standard deviations. State equals the frailty indicator plus twice the cognitive impairment indicator."
+SHARE,6,2015,Baseline start / History fallback,"Harmonized SHARE G, Release 9.0.0",Mortality,status,Interview status,r6iwstat,"At follow-up, codes 5 or 6 indicate death and override any living state. In SHARE interval 1 check both waves 7 and 8."
+SHARE,6,2015,Baseline start / History fallback,"Harmonized SHARE G, Release 9.0.0",Mortality,year,Year of death,radyear,"If no living state is available and the year of death is at or before the nominal interval end year, assign death."
+SHARE,6,2015,Baseline start / History fallback,"Harmonized SHARE G, Release 9.0.0",Engagement,soc,Social participation,r6socyr,Any social activity in the past year. Keep 1 for yes and 0 for no.
+SHARE,6,2015,Baseline start / History fallback,"SHARE IT module, Release 9.0.0",Engagement,dig,Digital or remote contact,it004_,Internet use in the past seven days. Map 1 to 1 and 5 to 0.
+SHARE,6,2015,Baseline start / History fallback,"Harmonized SHARE G, Release 9.0.0",Covariates,age,Age in years,r6agey,Use recorded start age.
+SHARE,6,2015,Baseline start / History fallback,"Harmonized SHARE G, Release 9.0.0",Covariates,sex,Sex,ragender,Subtract 1. Codes 1 and 2 become 0 and 1.
+SHARE,6,2015,Baseline start / History fallback,"Harmonized SHARE G, Release 9.0.0",Covariates,edu,Educational attainment,raeducl,"Retain only codes 1, 2 and 3."
+SHARE,6,2015,Baseline start / History fallback,"Harmonized SHARE G, Release 9.0.0",Covariates,marital,Married or partnered,r6mstat,"1, 2 or 3 becomes 1. 4, 5, 7 or 8 becomes 0."
+SHARE,6,2015,Baseline start / History fallback,"Harmonized SHARE G, Release 9.0.0",Covariates,income_q,Household income quartile,hh6itothhinc,"Remove negative values. Use quartiles 1–4 of nonmissing income across the matched cohort at this wave before age, country and state restrictions. Include boundary ties in the lower quartile."
+SHARE,6,2015,Baseline start / History fallback,"Harmonized SHARE G, Release 9.0.0",Covariates,emp,Employment,r6lbrf_s,"Code 1 for nonworking (3, 4, 6, 7, 8), 2 for working (1, 2) and 3 for retired (5)."
+SHARE,6,2015,Baseline start / History fallback,"Harmonized SHARE G, Release 9.0.0",Covariates,smoke,Smoking,r6smokev r6smoken,"In order, assign 3 for current = 1, 2 for ever = 1 and current = 0, then 1 for ever = 0."
+SHARE,6,2015,Baseline start / History fallback,"Harmonized SHARE G, Release 9.0.0",Covariates,drink,Alcohol use,r6drinkxw,Retain the wave-specific nonnegative code.
+SHARE,6,2015,Baseline start / History fallback,"Harmonized SHARE G, Release 9.0.0",Covariates,pa,Physical activity,r6vgactx r6mdactx,Score 1 if either vigorous or moderate activity has code 1–4. Otherwise score 0 if either has code 5. Leave other cases missing.
+SHARE,6,2015,Baseline start / History fallback,"Harmonized SHARE G, Release 9.0.0",Covariates,bmi_cat,Body mass index category,r6bmi,"Accept 10–80 kg/m². Assign 1 below 25, 2 from 25 to below 30, and 3 from 30 upwards."
+SHARE,6,2015,Baseline start / History fallback,"SHARE generated health variables, Release 9.0.0",Covariates,ncd,Chronic disease,chronicw6,Keep zero as 0 and cap the count at 1.
+SHARE,6,2015,Baseline start / History fallback,"SHARE MH module, Release 9.0.0",Covariates,lonely,Loneliness,mh037_,1 or 2 becomes 1 and 3 becomes 0.
+SHARE,6,2015,Baseline start / History fallback,"Harmonized SHARE G, Release 9.0.0",Geography,country,Country,country,Retain countries with at least 100 eligible adults at wave 6 and observed states in both waves 8 and 9. Include country in adjustment.
+SHARE,7,2017,Alternate follow-up and history,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI01,Self-rated health,r7shlt,"Codes 1, 2, 3, 4, 5 score 0, 0.25, 0.50, 0.75, 1 respectively."
+SHARE,7,2017,Alternate follow-up and history,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI02,Difficulty dressing,r7dressa,0 scores 0 and 1 scores 1.
+SHARE,7,2017,Alternate follow-up and history,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI03,Difficulty bathing,r7batha,0 scores 0 and 1 scores 1.
+SHARE,7,2017,Alternate follow-up and history,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI04,Difficulty eating,r7eata,0 scores 0 and 1 scores 1.
+SHARE,7,2017,Alternate follow-up and history,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI05,Difficulty getting into or out of bed,r7beda,0 scores 0 and 1 scores 1.
+SHARE,7,2017,Alternate follow-up and history,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI06,Difficulty using the toilet,r7toilta,0 scores 0 and 1 scores 1.
+SHARE,7,2017,Alternate follow-up and history,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI07,Difficulty managing money,r7moneya,0 scores 0 and 1 scores 1.
+SHARE,7,2017,Alternate follow-up and history,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI08,Difficulty taking medicines,r7medsa,0 scores 0 and 1 scores 1.
+SHARE,7,2017,Alternate follow-up and history,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI09,Difficulty shopping,r7shopa,0 scores 0 and 1 scores 1.
+SHARE,7,2017,Alternate follow-up and history,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI10,Difficulty preparing a meal,r7mealsa,0 scores 0 and 1 scores 1.
+SHARE,7,2017,Alternate follow-up and history,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI11,Difficulty walking,r7walk100a,0 scores 0 and 1 scores 1.
+SHARE,7,2017,Alternate follow-up and history,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI12,Difficulty rising from a chair,r7chaira,0 scores 0 and 1 scores 1.
+SHARE,7,2017,Alternate follow-up and history,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI13,Difficulty climbing several flights of stairs,r7climsa,0 scores 0 and 1 scores 1.
+SHARE,7,2017,Alternate follow-up and history,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI14,Difficulty stooping or kneeling,r7stoopa,0 scores 0 and 1 scores 1.
+SHARE,7,2017,Alternate follow-up and history,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI15,Difficulty lifting or carrying,r7lifta,0 scores 0 and 1 scores 1.
+SHARE,7,2017,Alternate follow-up and history,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI16,Difficulty picking up a coin,r7dimea,0 scores 0 and 1 scores 1.
+SHARE,7,2017,Alternate follow-up and history,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI17,Difficulty raising arms,r7armsa,0 scores 0 and 1 scores 1.
+SHARE,7,2017,Alternate follow-up and history,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI18,Hypertension,r7hibpe,0 scores 0 and 1 scores 1.
+SHARE,7,2017,Alternate follow-up and history,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI19,Diabetes,r7diabe,0 scores 0 and 1 scores 1.
+SHARE,7,2017,Alternate follow-up and history,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI20,Cancer,r7cancre,0 scores 0 and 1 scores 1.
+SHARE,7,2017,Alternate follow-up and history,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI21,Lung disease,r7lunge,0 scores 0 and 1 scores 1.
+SHARE,7,2017,Alternate follow-up and history,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI22,Heart disease,r7hearte,0 scores 0 and 1 scores 1.
+SHARE,7,2017,Alternate follow-up and history,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI23,Stroke,r7stroke,0 scores 0 and 1 scores 1.
+SHARE,7,2017,Alternate follow-up and history,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI24,Arthritis,r7arthre,0 scores 0 and 1 scores 1.
+SHARE,7,2017,Alternate follow-up and history,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI25,Depressed mood,—,Unavailable in this definition. Exclude from the denominator.
+SHARE,7,2017,Alternate follow-up and history,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI26,Everything felt like an effort,—,Unavailable in this definition. Exclude from the denominator.
+SHARE,7,2017,Alternate follow-up and history,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI27,Restless sleep,—,Unavailable in this definition. Exclude from the denominator.
+SHARE,7,2017,Alternate follow-up and history,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI28,Unhappiness,—,Unavailable in this definition. Exclude from the denominator.
+SHARE,7,2017,Alternate follow-up and history,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI29,Lack of enjoyment,—,Unavailable in this definition. Exclude from the denominator.
+SHARE,7,2017,Alternate follow-up and history,"Harmonized SHARE G, Release 9.0.0",Cognition,C1,Immediate recall,r7imrc,"Use the score from 0 to 10 inclusive. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 2.0201756141985334, 3.1378882267275263, 3.5258330180017214."
+SHARE,7,2017,Alternate follow-up and history,"Harmonized SHARE G, Release 9.0.0",Cognition,C2,Delayed recall,r7dlrc,"Use the score from 0 to 10 inclusive. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 0.0972611435641535, 1.0538952018930563, 1.5978654845106939."
+SHARE,7,2017,Alternate follow-up and history,"Harmonized SHARE G, Release 9.0.0",Cognition,C3,Date orientation,r7mo r7dy r7yr r7dw,"Sum correct responses for month, day of month, year and weekday. Require all parts. Each scores 0 or 1. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 2.8705322611214448, 3.3075695378017236, 3.3254891318530246."
+SHARE,7,2017,Alternate follow-up and history,"Harmonized SHARE G, Release 9.0.0",State inputs,norms,Education for cognitive norms,raeducl,"Use groups 1, 2 and 3 as recorded."
+SHARE,7,2017,Alternate follow-up and history,"Harmonized SHARE G, Release 9.0.0",State inputs,interview,Interview in this wave,inw7,Require 1 for a living state.
+SHARE,7,2017,Alternate follow-up and history,"Harmonized SHARE G, Release 9.0.0",Diagnostic exclusion,diagnosis,Dementia or Parkinson’s disease,r7alzdeme r7parkine,Require 0 for every listed field. A positive or missing value leaves the state unassigned.
+SHARE,7,2017,Alternate follow-up and history,Derived from the listed state inputs,State inputs,state,Living state,—,"Of 24 available deficits, require at least 24. Divide the sum by the valid count. Round to 12 decimal places. Frailty requires an index of at least 0.25. Require an education group and all three tests. Cognitive impairment requires at least two scores strictly below their cohort, wave and group means minus 1.5 standard deviations. State equals the frailty indicator plus twice the cognitive impairment indicator."
+SHARE,7,2017,Alternate follow-up and history,"Harmonized SHARE G, Release 9.0.0",Mortality,status,Interview status,r7iwstat,"At follow-up, codes 5 or 6 indicate death and override any living state. In SHARE interval 1 check both waves 7 and 8."
+SHARE,7,2017,Alternate follow-up and history,"Harmonized SHARE G, Release 9.0.0",Mortality,year,Year of death,radyear,"If no living state is available and the year of death is at or before the nominal interval end year, assign death."
+SHARE,7,2017,Alternate follow-up and history,"Harmonized SHARE G, Release 9.0.0",Engagement,soc,Social participation,r7socyr,Any social activity in the past year. Keep 1 for yes and 0 for no.
+SHARE,7,2017,Alternate follow-up and history,"SHARE IT module, Release 9.0.0",Engagement,dig,Digital or remote contact,it004_,Internet use in the past seven days. Map 1 to 1 and 5 to 0.
+SHARE,8,2019,Start / Follow-up,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI01,Self-rated health,r8shlt,"Codes 1, 2, 3, 4, 5 score 0, 0.25, 0.50, 0.75, 1 respectively."
+SHARE,8,2019,Start / Follow-up,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI02,Difficulty dressing,r8dressa,0 scores 0 and 1 scores 1.
+SHARE,8,2019,Start / Follow-up,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI03,Difficulty bathing,r8batha,0 scores 0 and 1 scores 1.
+SHARE,8,2019,Start / Follow-up,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI04,Difficulty eating,r8eata,0 scores 0 and 1 scores 1.
+SHARE,8,2019,Start / Follow-up,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI05,Difficulty getting into or out of bed,r8beda,0 scores 0 and 1 scores 1.
+SHARE,8,2019,Start / Follow-up,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI06,Difficulty using the toilet,r8toilta,0 scores 0 and 1 scores 1.
+SHARE,8,2019,Start / Follow-up,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI07,Difficulty managing money,r8moneya,0 scores 0 and 1 scores 1.
+SHARE,8,2019,Start / Follow-up,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI08,Difficulty taking medicines,r8medsa,0 scores 0 and 1 scores 1.
+SHARE,8,2019,Start / Follow-up,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI09,Difficulty shopping,r8shopa,0 scores 0 and 1 scores 1.
+SHARE,8,2019,Start / Follow-up,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI10,Difficulty preparing a meal,r8mealsa,0 scores 0 and 1 scores 1.
+SHARE,8,2019,Start / Follow-up,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI11,Difficulty walking,r8walk100a,0 scores 0 and 1 scores 1.
+SHARE,8,2019,Start / Follow-up,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI12,Difficulty rising from a chair,r8chaira,0 scores 0 and 1 scores 1.
+SHARE,8,2019,Start / Follow-up,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI13,Difficulty climbing several flights of stairs,r8climsa,0 scores 0 and 1 scores 1.
+SHARE,8,2019,Start / Follow-up,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI14,Difficulty stooping or kneeling,r8stoopa,0 scores 0 and 1 scores 1.
+SHARE,8,2019,Start / Follow-up,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI15,Difficulty lifting or carrying,r8lifta,0 scores 0 and 1 scores 1.
+SHARE,8,2019,Start / Follow-up,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI16,Difficulty picking up a coin,r8dimea,0 scores 0 and 1 scores 1.
+SHARE,8,2019,Start / Follow-up,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI17,Difficulty raising arms,r8armsa,0 scores 0 and 1 scores 1.
+SHARE,8,2019,Start / Follow-up,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI18,Hypertension,r8hibpe,0 scores 0 and 1 scores 1.
+SHARE,8,2019,Start / Follow-up,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI19,Diabetes,r8diabe,0 scores 0 and 1 scores 1.
+SHARE,8,2019,Start / Follow-up,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI20,Cancer,r8cancre,0 scores 0 and 1 scores 1.
+SHARE,8,2019,Start / Follow-up,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI21,Lung disease,r8lunge,0 scores 0 and 1 scores 1.
+SHARE,8,2019,Start / Follow-up,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI22,Heart disease,r8hearte,0 scores 0 and 1 scores 1.
+SHARE,8,2019,Start / Follow-up,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI23,Stroke,r8stroke,0 scores 0 and 1 scores 1.
+SHARE,8,2019,Start / Follow-up,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI24,Arthritis,r8arthre,0 scores 0 and 1 scores 1.
+SHARE,8,2019,Start / Follow-up,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI25,Depressed mood,—,Unavailable in this definition. Exclude from the denominator.
+SHARE,8,2019,Start / Follow-up,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI26,Everything felt like an effort,—,Unavailable in this definition. Exclude from the denominator.
+SHARE,8,2019,Start / Follow-up,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI27,Restless sleep,—,Unavailable in this definition. Exclude from the denominator.
+SHARE,8,2019,Start / Follow-up,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI28,Unhappiness,—,Unavailable in this definition. Exclude from the denominator.
+SHARE,8,2019,Start / Follow-up,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI29,Lack of enjoyment,—,Unavailable in this definition. Exclude from the denominator.
+SHARE,8,2019,Start / Follow-up,"Harmonized SHARE G, Release 9.0.0",Cognition,C1,Immediate recall,r8imrc,"Use the score from 0 to 10 inclusive. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 2.0061379098224634, 3.1483932347051664, 3.734986427947328."
+SHARE,8,2019,Start / Follow-up,"Harmonized SHARE G, Release 9.0.0",Cognition,C2,Delayed recall,r8dlrc,"Use the score from 0 to 10 inclusive. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 0.040017705935607495, 1.1004028713329497, 1.7937337763326595."
+SHARE,8,2019,Start / Follow-up,"Harmonized SHARE G, Release 9.0.0",Cognition,C3,Date orientation,r8mo r8dy r8yr r8dw,"Sum correct responses for month, day of month, year and weekday. Require all parts. Each scores 0 or 1. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 2.8954338314134147, 3.3138936280334987, 3.3813001729936314."
+SHARE,8,2019,Start / Follow-up,"Harmonized SHARE G, Release 9.0.0",State inputs,norms,Education for cognitive norms,raeducl,"Use groups 1, 2 and 3 as recorded."
+SHARE,8,2019,Start / Follow-up,"Harmonized SHARE G, Release 9.0.0",State inputs,interview,Interview in this wave,inw8,Require 1 for a living state.
+SHARE,8,2019,Start / Follow-up,"Harmonized SHARE G, Release 9.0.0",Diagnostic exclusion,diagnosis,Dementia or Parkinson’s disease,r8alzdeme r8parkine,Require 0 for every listed field. A positive or missing value leaves the state unassigned.
+SHARE,8,2019,Start / Follow-up,Derived from the listed state inputs,State inputs,state,Living state,—,"Of 24 available deficits, require at least 24. Divide the sum by the valid count. Round to 12 decimal places. Frailty requires an index of at least 0.25. Require an education group and all three tests. Cognitive impairment requires at least two scores strictly below their cohort, wave and group means minus 1.5 standard deviations. State equals the frailty indicator plus twice the cognitive impairment indicator."
+SHARE,8,2019,Start / Follow-up,"Harmonized SHARE G, Release 9.0.0",Mortality,status,Interview status,r8iwstat,"At follow-up, codes 5 or 6 indicate death and override any living state. In SHARE interval 1 check both waves 7 and 8."
+SHARE,8,2019,Start / Follow-up,"Harmonized SHARE G, Release 9.0.0",Mortality,year,Year of death,radyear,"If no living state is available and the year of death is at or before the nominal interval end year, assign death."
+SHARE,8,2019,Start / Follow-up,"Harmonized SHARE G, Release 9.0.0",Engagement,soc,Social participation,r8socyr,Any social activity in the past year. Keep 1 for yes and 0 for no.
+SHARE,8,2019,Start / Follow-up,"SHARE IT module, Release 9.0.0",Engagement,dig,Digital or remote contact,it004_,Internet use in the past seven days. Map 1 to 1 and 5 to 0.
+SHARE,8,2019,Start / Follow-up,"Harmonized SHARE G, Release 9.0.0",Covariates,age,Age in years,r8agey r6agey,"Use recorded start age. If missing, use baseline age plus 4 years."
+SHARE,8,2019,Start / Follow-up,"Harmonized SHARE G, Release 9.0.0",Covariates,sex,Sex,ragender,Subtract 1. Codes 1 and 2 become 0 and 1.
+SHARE,8,2019,Start / Follow-up,"Harmonized SHARE G, Release 9.0.0",Covariates,edu,Educational attainment,raeducl,"Retain only codes 1, 2 and 3."
+SHARE,8,2019,Start / Follow-up,"Harmonized SHARE G, Release 9.0.0",Covariates,marital,Married or partnered,r8mstat,"1, 2 or 3 becomes 1. 4, 5, 7 or 8 becomes 0."
+SHARE,8,2019,Start / Follow-up,"Harmonized SHARE G, Release 9.0.0",Covariates,income_q,Household income quartile,hh8itothhinc,"Remove negative values. Use quartiles 1–4 of nonmissing income across the matched cohort at this wave before age, country and state restrictions. Include boundary ties in the lower quartile."
+SHARE,8,2019,Start / Follow-up,"Harmonized SHARE G, Release 9.0.0",Covariates,emp,Employment,r8lbrf_s,"Code 1 for nonworking (3, 4, 6, 7, 8), 2 for working (1, 2) and 3 for retired (5)."
+SHARE,8,2019,Start / Follow-up,"Harmonized SHARE G, Release 9.0.0",Covariates,smoke,Smoking,r8smokev r8smoken,"In order, assign 3 for current = 1, 2 for ever = 1 and current = 0, then 1 for ever = 0."
+SHARE,8,2019,Start / Follow-up,"Harmonized SHARE G, Release 9.0.0",Covariates,drink,Alcohol use,r8drinkxw,Retain the wave-specific nonnegative code.
+SHARE,8,2019,Start / Follow-up,"Harmonized SHARE G, Release 9.0.0",Covariates,pa,Physical activity,r8vgactx r8mdactx,Score 1 if either vigorous or moderate activity has code 1–4. Otherwise score 0 if either has code 5. Leave other cases missing.
+SHARE,8,2019,Start / Follow-up,"Harmonized SHARE G, Release 9.0.0",Covariates,bmi_cat,Body mass index category,r8bmi,"Accept 10–80 kg/m². Assign 1 below 25, 2 from 25 to below 30, and 3 from 30 upwards."
+SHARE,8,2019,Start / Follow-up,"SHARE generated health variables, Release 9.0.0",Covariates,ncd,Chronic disease,chronicw8,Keep zero as 0 and cap the count at 1.
+SHARE,8,2019,Start / Follow-up,"SHARE MH module, Release 9.0.0",Covariates,lonely,Loneliness,mh037_,1 or 2 becomes 1 and 3 becomes 0.
+SHARE,8,2019,Start / Follow-up,"Harmonized SHARE G, Release 9.0.0",Geography,country,Country,country,Retain countries with at least 100 eligible adults at wave 6 and observed states in both waves 8 and 9. Include country in adjustment.
+SHARE,9,2022,Follow-up,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI01,Self-rated health,r9shlt,"Codes 1, 2, 3, 4, 5 score 0, 0.25, 0.50, 0.75, 1 respectively."
+SHARE,9,2022,Follow-up,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI02,Difficulty dressing,r9dressa,0 scores 0 and 1 scores 1.
+SHARE,9,2022,Follow-up,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI03,Difficulty bathing,r9batha,0 scores 0 and 1 scores 1.
+SHARE,9,2022,Follow-up,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI04,Difficulty eating,r9eata,0 scores 0 and 1 scores 1.
+SHARE,9,2022,Follow-up,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI05,Difficulty getting into or out of bed,r9beda,0 scores 0 and 1 scores 1.
+SHARE,9,2022,Follow-up,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI06,Difficulty using the toilet,r9toilta,0 scores 0 and 1 scores 1.
+SHARE,9,2022,Follow-up,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI07,Difficulty managing money,r9moneya,0 scores 0 and 1 scores 1.
+SHARE,9,2022,Follow-up,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI08,Difficulty taking medicines,r9medsa,0 scores 0 and 1 scores 1.
+SHARE,9,2022,Follow-up,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI09,Difficulty shopping,r9shopa,0 scores 0 and 1 scores 1.
+SHARE,9,2022,Follow-up,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI10,Difficulty preparing a meal,r9mealsa,0 scores 0 and 1 scores 1.
+SHARE,9,2022,Follow-up,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI11,Difficulty walking,r9walk100a,0 scores 0 and 1 scores 1.
+SHARE,9,2022,Follow-up,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI12,Difficulty rising from a chair,r9chaira,0 scores 0 and 1 scores 1.
+SHARE,9,2022,Follow-up,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI13,Difficulty climbing several flights of stairs,r9climsa,0 scores 0 and 1 scores 1.
+SHARE,9,2022,Follow-up,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI14,Difficulty stooping or kneeling,r9stoopa,0 scores 0 and 1 scores 1.
+SHARE,9,2022,Follow-up,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI15,Difficulty lifting or carrying,r9lifta,0 scores 0 and 1 scores 1.
+SHARE,9,2022,Follow-up,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI16,Difficulty picking up a coin,r9dimea,0 scores 0 and 1 scores 1.
+SHARE,9,2022,Follow-up,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI17,Difficulty raising arms,r9armsa,0 scores 0 and 1 scores 1.
+SHARE,9,2022,Follow-up,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI18,Hypertension,r9hibpe,0 scores 0 and 1 scores 1.
+SHARE,9,2022,Follow-up,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI19,Diabetes,r9diabe,0 scores 0 and 1 scores 1.
+SHARE,9,2022,Follow-up,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI20,Cancer,r9cancre,0 scores 0 and 1 scores 1.
+SHARE,9,2022,Follow-up,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI21,Lung disease,r9lunge,0 scores 0 and 1 scores 1.
+SHARE,9,2022,Follow-up,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI22,Heart disease,r9hearte,0 scores 0 and 1 scores 1.
+SHARE,9,2022,Follow-up,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI23,Stroke,r9stroke,0 scores 0 and 1 scores 1.
+SHARE,9,2022,Follow-up,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI24,Arthritis,r9arthre,0 scores 0 and 1 scores 1.
+SHARE,9,2022,Follow-up,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI25,Depressed mood,—,Unavailable in this definition. Exclude from the denominator.
+SHARE,9,2022,Follow-up,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI26,Everything felt like an effort,—,Unavailable in this definition. Exclude from the denominator.
+SHARE,9,2022,Follow-up,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI27,Restless sleep,—,Unavailable in this definition. Exclude from the denominator.
+SHARE,9,2022,Follow-up,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI28,Unhappiness,—,Unavailable in this definition. Exclude from the denominator.
+SHARE,9,2022,Follow-up,"Harmonized SHARE G, Release 9.0.0",Frailty index,FI29,Lack of enjoyment,—,Unavailable in this definition. Exclude from the denominator.
+SHARE,9,2022,Follow-up,"Harmonized SHARE G, Release 9.0.0",Cognition,C1,Immediate recall,r9imrc,"Use the score from 0 to 10 inclusive. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 2.0210962995822572, 3.094003218539453, 3.702825184101943."
+SHARE,9,2022,Follow-up,"Harmonized SHARE G, Release 9.0.0",Cognition,C2,Delayed recall,r9dlrc,"Use the score from 0 to 10 inclusive. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 0.09472281161199048, 1.022345579854301, 1.7573555227421176."
+SHARE,9,2022,Follow-up,"Harmonized SHARE G, Release 9.0.0",Cognition,C3,Date orientation,r9mo r9dy r9yr r9dw,"Sum correct responses for month, day of month, year and weekday. Require all parts. Each scores 0 or 1. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 2.927111505846736, 3.3520303744012185, 3.387782338897243."
+SHARE,9,2022,Follow-up,"Harmonized SHARE G, Release 9.0.0",State inputs,norms,Education for cognitive norms,raeducl,"Use groups 1, 2 and 3 as recorded."
+SHARE,9,2022,Follow-up,"Harmonized SHARE G, Release 9.0.0",State inputs,interview,Interview in this wave,inw9,Require 1 for a living state.
+SHARE,9,2022,Follow-up,"Harmonized SHARE G, Release 9.0.0",Diagnostic exclusion,diagnosis,Dementia or Parkinson’s disease,r9alzdeme r9parkine,Require 0 for every listed field. A positive or missing value leaves the state unassigned.
+SHARE,9,2022,Follow-up,Derived from the listed state inputs,State inputs,state,Living state,—,"Of 24 available deficits, require at least 24. Divide the sum by the valid count. Round to 12 decimal places. Frailty requires an index of at least 0.25. Require an education group and all three tests. Cognitive impairment requires at least two scores strictly below their cohort, wave and group means minus 1.5 standard deviations. State equals the frailty indicator plus twice the cognitive impairment indicator."
+SHARE,9,2022,Follow-up,"Harmonized SHARE G, Release 9.0.0",Mortality,status,Interview status,r9iwstat,"At follow-up, codes 5 or 6 indicate death and override any living state. In SHARE interval 1 check both waves 7 and 8."
+SHARE,9,2022,Follow-up,"Harmonized SHARE G, Release 9.0.0",Mortality,year,Year of death,radyear,"If no living state is available and the year of death is at or before the nominal interval end year, assign death."
+CHARLS,1,2011,History,Harmonized CHARLS D,Frailty index,FI01,Self-rated health,r1shlt,"Codes 1, 2, 3, 4, 5 score 0, 0.25, 0.50, 0.75, 1 respectively."
+CHARLS,1,2011,History,Harmonized CHARLS D,Frailty index,FI02,Difficulty dressing,r1dressa,0 scores 0 and 1 scores 1.
+CHARLS,1,2011,History,Harmonized CHARLS D,Frailty index,FI03,Difficulty bathing,r1batha,0 scores 0 and 1 scores 1.
+CHARLS,1,2011,History,Harmonized CHARLS D,Frailty index,FI04,Difficulty eating,r1eata,0 scores 0 and 1 scores 1.
+CHARLS,1,2011,History,Harmonized CHARLS D,Frailty index,FI05,Difficulty getting into or out of bed,r1beda,0 scores 0 and 1 scores 1.
+CHARLS,1,2011,History,Harmonized CHARLS D,Frailty index,FI06,Difficulty using the toilet,r1toilta,0 scores 0 and 1 scores 1.
+CHARLS,1,2011,History,Harmonized CHARLS D,Frailty index,FI07,Difficulty managing money,r1moneya,0 scores 0 and 1 scores 1.
+CHARLS,1,2011,History,Harmonized CHARLS D,Frailty index,FI08,Difficulty taking medicines,r1medsa,0 scores 0 and 1 scores 1.
+CHARLS,1,2011,History,Harmonized CHARLS D,Frailty index,FI09,Difficulty shopping,r1shopa,0 scores 0 and 1 scores 1.
+CHARLS,1,2011,History,Harmonized CHARLS D,Frailty index,FI10,Difficulty preparing a meal,r1mealsa,0 scores 0 and 1 scores 1.
+CHARLS,1,2011,History,Harmonized CHARLS D,Frailty index,FI11,Difficulty walking,r1walk100a,0 scores 0 and 1 scores 1.
+CHARLS,1,2011,History,Harmonized CHARLS D,Frailty index,FI12,Difficulty rising from a chair,r1chaira,0 scores 0 and 1 scores 1.
+CHARLS,1,2011,History,Harmonized CHARLS D,Frailty index,FI13,Difficulty climbing several flights of stairs,r1climsa,0 scores 0 and 1 scores 1.
+CHARLS,1,2011,History,Harmonized CHARLS D,Frailty index,FI14,Difficulty stooping or kneeling,r1stoopa,0 scores 0 and 1 scores 1.
+CHARLS,1,2011,History,Harmonized CHARLS D,Frailty index,FI15,Difficulty lifting or carrying,r1lifta,0 scores 0 and 1 scores 1.
+CHARLS,1,2011,History,Harmonized CHARLS D,Frailty index,FI16,Difficulty picking up a coin,r1dimea,0 scores 0 and 1 scores 1.
+CHARLS,1,2011,History,Harmonized CHARLS D,Frailty index,FI17,Difficulty raising arms,r1armsa,0 scores 0 and 1 scores 1.
+CHARLS,1,2011,History,Harmonized CHARLS D,Frailty index,FI18,Hypertension,r1hibpe,0 scores 0 and 1 scores 1.
+CHARLS,1,2011,History,Harmonized CHARLS D,Frailty index,FI19,Diabetes,r1diabe,0 scores 0 and 1 scores 1.
+CHARLS,1,2011,History,Harmonized CHARLS D,Frailty index,FI20,Cancer,r1cancre,0 scores 0 and 1 scores 1.
+CHARLS,1,2011,History,Harmonized CHARLS D,Frailty index,FI21,Lung disease,r1lunge,0 scores 0 and 1 scores 1.
+CHARLS,1,2011,History,Harmonized CHARLS D,Frailty index,FI22,Heart disease,r1hearte,0 scores 0 and 1 scores 1.
+CHARLS,1,2011,History,Harmonized CHARLS D,Frailty index,FI23,Stroke,r1stroke,0 scores 0 and 1 scores 1.
+CHARLS,1,2011,History,Harmonized CHARLS D,Frailty index,FI24,Arthritis,r1arthre,0 scores 0 and 1 scores 1.
+CHARLS,1,2011,History,Harmonized CHARLS D,Frailty index,FI25,Depressed mood,r1depresl,1 or 2 scores 0. 3 or 4 scores 1.
+CHARLS,1,2011,History,Harmonized CHARLS D,Frailty index,FI26,Everything felt like an effort,r1effortl,1 or 2 scores 0. 3 or 4 scores 1.
+CHARLS,1,2011,History,Harmonized CHARLS D,Frailty index,FI27,Restless sleep,r1sleeprl,1 or 2 scores 0. 3 or 4 scores 1.
+CHARLS,1,2011,History,Harmonized CHARLS D,Frailty index,FI28,Unhappiness,r1whappyl,1 or 2 scores 1. 3 or 4 scores 0.
+CHARLS,1,2011,History,Harmonized CHARLS D,Frailty index,FI29,Lack of enjoyment,—,Unavailable in this definition. Exclude from the denominator.
+CHARLS,1,2011,History,Harmonized CHARLS D,Cognition,C1,Immediate recall,r1imrc,"Use the score from 0 to 10 inclusive. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 1.5369823249270325, 2.7648951022019133, 3.132489401675843."
+CHARLS,1,2011,History,Harmonized CHARLS D,Cognition,C2,Delayed recall,r1dlrc,"Use the score from 0 to 10 inclusive. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 0.1744782616333178, 1.3955202210730184, 1.5768199809896477."
+CHARLS,1,2011,History,Harmonized CHARLS D,Cognition,C3,Date orientation,r1mo r1dy r1yr r1dw,"Sum correct responses for month, day of month, year and weekday. Require all parts. Each scores 0 or 1. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 1.4109179289066933, 2.720758809501922, 3.0744744745366557."
+CHARLS,1,2011,History,Harmonized CHARLS D,State inputs,norms,Education for cognitive norms,raeducl,"0 or 1 maps to group 1, 2 to group 2 and 3 to group 3."
+CHARLS,1,2011,History,Harmonized CHARLS D,State inputs,interview,Interview in this wave,inw1,Require 1 for a living state.
+CHARLS,1,2011,History,Harmonized CHARLS D,Diagnostic exclusion,diagnosis,Memory-related disease,r1memrye,Require 0 for every listed field. A positive or missing value leaves the state unassigned.
+CHARLS,1,2011,History,Derived from the listed state inputs,State inputs,state,Living state,—,"Of 28 available deficits, require at least 24. Divide the sum by the valid count. Round to 12 decimal places. Frailty requires an index of at least 0.25. Require an education group and all three tests. Cognitive impairment requires at least two scores strictly below their cohort, wave and group means minus 1.5 standard deviations. State equals the frailty indicator plus twice the cognitive impairment indicator."
+CHARLS,1,2011,History,CHARLS Health Status and Functioning,Engagement,soc,Social participation,da056s1 da056s2 da056s3 da056s4 da056s5 da056s6 da056s7 da056s8 da056s9 da056s10 da056s11 da056s12,"Activities in the past month. Item i is selected if it equals i. Require a selected response (including 12 for none) or an explicit zero in the block, and nonmissing responses for items 1, 2, 4, 5 and 6. Score 1 for any of these five activities (friends, games or community club, sport or social club, community organization, volunteering or charity), otherwise 0."
+CHARLS,1,2011,History,CHARLS Health Status and Functioning,Engagement,dig,Digital or remote contact,da056s10,Code 10 indicates internet use in the past month and scores 1. Otherwise score 0 if social activity is observed. Leave the rest missing.
+CHARLS,2,2013,Baseline start / History,Harmonized CHARLS D,Frailty index,FI01,Self-rated health,r2shlt,"Codes 1, 2, 3, 4, 5 score 0, 0.25, 0.50, 0.75, 1 respectively."
+CHARLS,2,2013,Baseline start / History,Harmonized CHARLS D,Frailty index,FI02,Difficulty dressing,r2dressa,0 scores 0 and 1 scores 1.
+CHARLS,2,2013,Baseline start / History,Harmonized CHARLS D,Frailty index,FI03,Difficulty bathing,r2batha,0 scores 0 and 1 scores 1.
+CHARLS,2,2013,Baseline start / History,Harmonized CHARLS D,Frailty index,FI04,Difficulty eating,r2eata,0 scores 0 and 1 scores 1.
+CHARLS,2,2013,Baseline start / History,Harmonized CHARLS D,Frailty index,FI05,Difficulty getting into or out of bed,r2beda,0 scores 0 and 1 scores 1.
+CHARLS,2,2013,Baseline start / History,Harmonized CHARLS D,Frailty index,FI06,Difficulty using the toilet,r2toilta,0 scores 0 and 1 scores 1.
+CHARLS,2,2013,Baseline start / History,Harmonized CHARLS D,Frailty index,FI07,Difficulty managing money,r2moneya,0 scores 0 and 1 scores 1.
+CHARLS,2,2013,Baseline start / History,Harmonized CHARLS D,Frailty index,FI08,Difficulty taking medicines,r2medsa,0 scores 0 and 1 scores 1.
+CHARLS,2,2013,Baseline start / History,Harmonized CHARLS D,Frailty index,FI09,Difficulty shopping,r2shopa,0 scores 0 and 1 scores 1.
+CHARLS,2,2013,Baseline start / History,Harmonized CHARLS D,Frailty index,FI10,Difficulty preparing a meal,r2mealsa,0 scores 0 and 1 scores 1.
+CHARLS,2,2013,Baseline start / History,Harmonized CHARLS D,Frailty index,FI11,Difficulty walking,r2walk100a,0 scores 0 and 1 scores 1.
+CHARLS,2,2013,Baseline start / History,Harmonized CHARLS D,Frailty index,FI12,Difficulty rising from a chair,r2chaira,0 scores 0 and 1 scores 1.
+CHARLS,2,2013,Baseline start / History,Harmonized CHARLS D,Frailty index,FI13,Difficulty climbing several flights of stairs,r2climsa,0 scores 0 and 1 scores 1.
+CHARLS,2,2013,Baseline start / History,Harmonized CHARLS D,Frailty index,FI14,Difficulty stooping or kneeling,r2stoopa,0 scores 0 and 1 scores 1.
+CHARLS,2,2013,Baseline start / History,Harmonized CHARLS D,Frailty index,FI15,Difficulty lifting or carrying,r2lifta,0 scores 0 and 1 scores 1.
+CHARLS,2,2013,Baseline start / History,Harmonized CHARLS D,Frailty index,FI16,Difficulty picking up a coin,r2dimea,0 scores 0 and 1 scores 1.
+CHARLS,2,2013,Baseline start / History,Harmonized CHARLS D,Frailty index,FI17,Difficulty raising arms,r2armsa,0 scores 0 and 1 scores 1.
+CHARLS,2,2013,Baseline start / History,Harmonized CHARLS D,Frailty index,FI18,Hypertension,r2hibpe,0 scores 0 and 1 scores 1.
+CHARLS,2,2013,Baseline start / History,Harmonized CHARLS D,Frailty index,FI19,Diabetes,r2diabe,0 scores 0 and 1 scores 1.
+CHARLS,2,2013,Baseline start / History,Harmonized CHARLS D,Frailty index,FI20,Cancer,r2cancre,0 scores 0 and 1 scores 1.
+CHARLS,2,2013,Baseline start / History,Harmonized CHARLS D,Frailty index,FI21,Lung disease,r2lunge,0 scores 0 and 1 scores 1.
+CHARLS,2,2013,Baseline start / History,Harmonized CHARLS D,Frailty index,FI22,Heart disease,r2hearte,0 scores 0 and 1 scores 1.
+CHARLS,2,2013,Baseline start / History,Harmonized CHARLS D,Frailty index,FI23,Stroke,r2stroke,0 scores 0 and 1 scores 1.
+CHARLS,2,2013,Baseline start / History,Harmonized CHARLS D,Frailty index,FI24,Arthritis,r2arthre,0 scores 0 and 1 scores 1.
+CHARLS,2,2013,Baseline start / History,Harmonized CHARLS D,Frailty index,FI25,Depressed mood,r2depresl,1 or 2 scores 0. 3 or 4 scores 1.
+CHARLS,2,2013,Baseline start / History,Harmonized CHARLS D,Frailty index,FI26,Everything felt like an effort,r2effortl,1 or 2 scores 0. 3 or 4 scores 1.
+CHARLS,2,2013,Baseline start / History,Harmonized CHARLS D,Frailty index,FI27,Restless sleep,r2sleeprl,1 or 2 scores 0. 3 or 4 scores 1.
+CHARLS,2,2013,Baseline start / History,Harmonized CHARLS D,Frailty index,FI28,Unhappiness,r2whappyl,1 or 2 scores 1. 3 or 4 scores 0.
+CHARLS,2,2013,Baseline start / History,Harmonized CHARLS D,Frailty index,FI29,Lack of enjoyment,—,Unavailable in this definition. Exclude from the denominator.
+CHARLS,2,2013,Baseline start / History,Harmonized CHARLS D,Cognition,C1,Immediate recall,r2imrc,"Use the score from 0 to 10 inclusive. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 1.5913881294393875, 2.870548401725186, 3.1179837262335814."
+CHARLS,2,2013,Baseline start / History,Harmonized CHARLS D,Cognition,C2,Delayed recall,r2dlrc,"Use the score from 0 to 10 inclusive. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 0.1873244064738513, 1.5364064314437194, 1.9358431258122364."
+CHARLS,2,2013,Baseline start / History,Harmonized CHARLS D,Cognition,C3,Date orientation,r2mo r2dy r2yr r2dw,"Sum correct responses for month, day of month, year and weekday. Require all parts. Each scores 0 or 1. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 1.3457279657114545, 2.633051590806212, 3.224194410375012."
+CHARLS,2,2013,Baseline start / History,Harmonized CHARLS D,State inputs,norms,Education for cognitive norms,raeducl,"0 or 1 maps to group 1, 2 to group 2 and 3 to group 3."
+CHARLS,2,2013,Baseline start / History,Harmonized CHARLS D,State inputs,interview,Interview in this wave,inw2,Require 1 for a living state.
+CHARLS,2,2013,Baseline start / History,Harmonized CHARLS D,Diagnostic exclusion,diagnosis,Memory-related disease,r2memrye,Require 0 for every listed field. A positive or missing value leaves the state unassigned.
+CHARLS,2,2013,Baseline start / History,Derived from the listed state inputs,State inputs,state,Living state,—,"Of 28 available deficits, require at least 24. Divide the sum by the valid count. Round to 12 decimal places. Frailty requires an index of at least 0.25. Require an education group and all three tests. Cognitive impairment requires at least two scores strictly below their cohort, wave and group means minus 1.5 standard deviations. State equals the frailty indicator plus twice the cognitive impairment indicator."
+CHARLS,2,2013,Baseline start / History,Harmonized CHARLS D,Mortality,status,Interview status,r2iwstat,"At follow-up, codes 5 or 6 indicate death and override any living state."
+CHARLS,2,2013,Baseline start / History,Harmonized CHARLS D,Mortality,year,Year of death,radyear,"If no living state is available and the year of death is at or before the nominal interval end year, assign death."
+CHARLS,2,2013,Baseline start / History,CHARLS Health Status and Functioning,Engagement,soc,Social participation,da056s1 da056s2 da056s3 da056s4 da056s5 da056s6 da056s7 da056s8 da056s9 da056s10 da056s11 da056s12,"Activities in the past month. Item i is selected if it equals i. Require a selected response (including 12 for none) or an explicit zero in the block, and nonmissing responses for items 1, 2, 4, 5 and 6. Score 1 for any of these five activities (friends, games or community club, sport or social club, community organization, volunteering or charity), otherwise 0."
+CHARLS,2,2013,Baseline start / History,CHARLS Health Status and Functioning,Engagement,dig,Digital or remote contact,da056s10,Code 10 indicates internet use in the past month and scores 1. Otherwise score 0 if social activity is observed. Leave the rest missing.
+CHARLS,2,2013,Baseline start / History,Harmonized CHARLS D,Covariates,age,Age in years,r2agey,Use recorded start age.
+CHARLS,2,2013,Baseline start / History,Harmonized CHARLS D,Covariates,sex,Sex,ragender,Subtract 1. Codes 1 and 2 become 0 and 1.
+CHARLS,2,2013,Baseline start / History,Harmonized CHARLS D,Covariates,edu,Educational attainment,raeducl,"Retain only codes 1, 2 and 3."
+CHARLS,2,2013,Baseline start / History,Harmonized CHARLS D,Covariates,marital,Married or partnered,r2mstat,"1, 2 or 3 becomes 1. 4, 5, 7 or 8 becomes 0."
+CHARLS,2,2013,Baseline start / History,Harmonized CHARLS D,Covariates,income_q,Household income quartile,hh2itot,"Remove negative values. Use quartiles 1–4 of nonmissing income across the matched cohort at this wave before age, country and state restrictions. Include boundary ties in the lower quartile."
+CHARLS,2,2013,Baseline start / History,Harmonized CHARLS D,Covariates,emp,Employment,r2lbrf_c,"Code 1 for nonworking (5, 6, 8), 2 for working (1, 2, 3, 4) and 3 for retired (7)."
+CHARLS,2,2013,Baseline start / History,Harmonized CHARLS D,Covariates,smoke,Smoking,r2smokev r2smoken,"In order, assign 3 for current = 1, 2 for ever = 1 and current = 0, then 1 for ever = 0."
+CHARLS,2,2013,Baseline start / History,Harmonized CHARLS D,Covariates,drink,Alcohol use,r2drinkl,Retain the wave-specific nonnegative code.
+CHARLS,2,2013,Baseline start / History,Harmonized CHARLS D,Covariates,pa,Physical activity,r2vgact_c r2mdact_c,Score 1 if either vigorous or moderate activity has code 1. Otherwise score 0 if either has code 0. Leave other cases missing.
+CHARLS,2,2013,Baseline start / History,Harmonized CHARLS D,Covariates,bmi_cat,Body mass index category,r2mbmi,"Accept 10–80 kg/m². Assign 1 below 25, 2 from 25 to below 30, and 3 from 30 upwards."
+CHARLS,2,2013,Baseline start / History,Harmonized CHARLS D,Covariates,ncd,Chronic disease,r2hibpe r2diabe r2cancre r2lunge r2hearte r2stroke r2arthre,Any of the seven diseases coded 1 gives 1. Otherwise at least four zeros give 0. Leave other cases missing.
+CHARLS,2,2013,Baseline start / History,Harmonized CHARLS D,Covariates,lonely,Loneliness,r2flonel,1–3 become 0 and 4 becomes 1.
+CHARLS,3,2015,Start / Follow-up,Harmonized CHARLS D,Frailty index,FI01,Self-rated health,r3shlt,"Codes 1, 2, 3, 4, 5 score 0, 0.25, 0.50, 0.75, 1 respectively."
+CHARLS,3,2015,Start / Follow-up,Harmonized CHARLS D,Frailty index,FI02,Difficulty dressing,r3dressa,0 scores 0 and 1 scores 1.
+CHARLS,3,2015,Start / Follow-up,Harmonized CHARLS D,Frailty index,FI03,Difficulty bathing,r3batha,0 scores 0 and 1 scores 1.
+CHARLS,3,2015,Start / Follow-up,Harmonized CHARLS D,Frailty index,FI04,Difficulty eating,r3eata,0 scores 0 and 1 scores 1.
+CHARLS,3,2015,Start / Follow-up,Harmonized CHARLS D,Frailty index,FI05,Difficulty getting into or out of bed,r3beda,0 scores 0 and 1 scores 1.
+CHARLS,3,2015,Start / Follow-up,Harmonized CHARLS D,Frailty index,FI06,Difficulty using the toilet,r3toilta,0 scores 0 and 1 scores 1.
+CHARLS,3,2015,Start / Follow-up,Harmonized CHARLS D,Frailty index,FI07,Difficulty managing money,r3moneya,0 scores 0 and 1 scores 1.
+CHARLS,3,2015,Start / Follow-up,Harmonized CHARLS D,Frailty index,FI08,Difficulty taking medicines,r3medsa,0 scores 0 and 1 scores 1.
+CHARLS,3,2015,Start / Follow-up,Harmonized CHARLS D,Frailty index,FI09,Difficulty shopping,r3shopa,0 scores 0 and 1 scores 1.
+CHARLS,3,2015,Start / Follow-up,Harmonized CHARLS D,Frailty index,FI10,Difficulty preparing a meal,r3mealsa,0 scores 0 and 1 scores 1.
+CHARLS,3,2015,Start / Follow-up,Harmonized CHARLS D,Frailty index,FI11,Difficulty walking,r3walk100a,0 scores 0 and 1 scores 1.
+CHARLS,3,2015,Start / Follow-up,Harmonized CHARLS D,Frailty index,FI12,Difficulty rising from a chair,r3chaira,0 scores 0 and 1 scores 1.
+CHARLS,3,2015,Start / Follow-up,Harmonized CHARLS D,Frailty index,FI13,Difficulty climbing several flights of stairs,r3climsa,0 scores 0 and 1 scores 1.
+CHARLS,3,2015,Start / Follow-up,Harmonized CHARLS D,Frailty index,FI14,Difficulty stooping or kneeling,r3stoopa,0 scores 0 and 1 scores 1.
+CHARLS,3,2015,Start / Follow-up,Harmonized CHARLS D,Frailty index,FI15,Difficulty lifting or carrying,r3lifta,0 scores 0 and 1 scores 1.
+CHARLS,3,2015,Start / Follow-up,Harmonized CHARLS D,Frailty index,FI16,Difficulty picking up a coin,r3dimea,0 scores 0 and 1 scores 1.
+CHARLS,3,2015,Start / Follow-up,Harmonized CHARLS D,Frailty index,FI17,Difficulty raising arms,r3armsa,0 scores 0 and 1 scores 1.
+CHARLS,3,2015,Start / Follow-up,Harmonized CHARLS D,Frailty index,FI18,Hypertension,r3hibpe,0 scores 0 and 1 scores 1.
+CHARLS,3,2015,Start / Follow-up,Harmonized CHARLS D,Frailty index,FI19,Diabetes,r3diabe,0 scores 0 and 1 scores 1.
+CHARLS,3,2015,Start / Follow-up,Harmonized CHARLS D,Frailty index,FI20,Cancer,r3cancre,0 scores 0 and 1 scores 1.
+CHARLS,3,2015,Start / Follow-up,Harmonized CHARLS D,Frailty index,FI21,Lung disease,r3lunge,0 scores 0 and 1 scores 1.
+CHARLS,3,2015,Start / Follow-up,Harmonized CHARLS D,Frailty index,FI22,Heart disease,r3hearte,0 scores 0 and 1 scores 1.
+CHARLS,3,2015,Start / Follow-up,Harmonized CHARLS D,Frailty index,FI23,Stroke,r3stroke,0 scores 0 and 1 scores 1.
+CHARLS,3,2015,Start / Follow-up,Harmonized CHARLS D,Frailty index,FI24,Arthritis,r3arthre,0 scores 0 and 1 scores 1.
+CHARLS,3,2015,Start / Follow-up,Harmonized CHARLS D,Frailty index,FI25,Depressed mood,r3depresl,1 or 2 scores 0. 3 or 4 scores 1.
+CHARLS,3,2015,Start / Follow-up,Harmonized CHARLS D,Frailty index,FI26,Everything felt like an effort,r3effortl,1 or 2 scores 0. 3 or 4 scores 1.
+CHARLS,3,2015,Start / Follow-up,Harmonized CHARLS D,Frailty index,FI27,Restless sleep,r3sleeprl,1 or 2 scores 0. 3 or 4 scores 1.
+CHARLS,3,2015,Start / Follow-up,Harmonized CHARLS D,Frailty index,FI28,Unhappiness,r3whappyl,1 or 2 scores 1. 3 or 4 scores 0.
+CHARLS,3,2015,Start / Follow-up,Harmonized CHARLS D,Frailty index,FI29,Lack of enjoyment,—,Unavailable in this definition. Exclude from the denominator.
+CHARLS,3,2015,Start / Follow-up,Harmonized CHARLS D,Cognition,C1,Immediate recall,r3imrc,"Use the score from 0 to 10 inclusive. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 1.014091692962412, 2.7126278849936734, 3.1543773029705617."
+CHARLS,3,2015,Start / Follow-up,Harmonized CHARLS D,Cognition,C2,Delayed recall,r3dlrc,"Use the score from 0 to 10 inclusive. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are -0.2710222593894267, 1.3326482701597149, 1.8319146690398584."
+CHARLS,3,2015,Start / Follow-up,Harmonized CHARLS D,Cognition,C3,Date orientation,r3mo r3dy r3yr r3dw,"Sum correct responses for month, day of month, year and weekday. Require all parts. Each scores 0 or 1. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 1.2372050347000334, 2.512796999522497, 3.063954118730041."
+CHARLS,3,2015,Start / Follow-up,Harmonized CHARLS D,State inputs,norms,Education for cognitive norms,raeducl,"0 or 1 maps to group 1, 2 to group 2 and 3 to group 3."
+CHARLS,3,2015,Start / Follow-up,Harmonized CHARLS D,State inputs,interview,Interview in this wave,inw3,Require 1 for a living state.
+CHARLS,3,2015,Start / Follow-up,Harmonized CHARLS D,Diagnostic exclusion,diagnosis,Memory-related disease,r3memrye,Require 0 for every listed field. A positive or missing value leaves the state unassigned.
+CHARLS,3,2015,Start / Follow-up,Derived from the listed state inputs,State inputs,state,Living state,—,"Of 28 available deficits, require at least 24. Divide the sum by the valid count. Round to 12 decimal places. Frailty requires an index of at least 0.25. Require an education group and all three tests. Cognitive impairment requires at least two scores strictly below their cohort, wave and group means minus 1.5 standard deviations. State equals the frailty indicator plus twice the cognitive impairment indicator."
+CHARLS,3,2015,Start / Follow-up,Harmonized CHARLS D,Mortality,status,Interview status,r3iwstat,"At follow-up, codes 5 or 6 indicate death and override any living state."
+CHARLS,3,2015,Start / Follow-up,Harmonized CHARLS D,Mortality,year,Year of death,radyear,"If no living state is available and the year of death is at or before the nominal interval end year, assign death."
+CHARLS,3,2015,Start / Follow-up,CHARLS Health Status and Functioning,Engagement,soc,Social participation,da056s1 da056s2 da056s3 da056s4 da056s5 da056s6 da056s7 da056s8 da056s9 da056s10 da056s11 da056s12,"Activities in the past month. Item i is selected if it equals i. Require a selected response (including 12 for none) or an explicit zero in the block, and nonmissing responses for items 1, 2, 4, 5 and 6. Score 1 for any of these five activities (friends, games or community club, sport or social club, community organization, volunteering or charity), otherwise 0."
+CHARLS,3,2015,Start / Follow-up,CHARLS Health Status and Functioning,Engagement,dig,Digital or remote contact,da056s10,Code 10 indicates internet use in the past month and scores 1. Otherwise score 0 if social activity is observed. Leave the rest missing.
+CHARLS,3,2015,Start / Follow-up,Harmonized CHARLS D,Covariates,age,Age in years,r3agey r2agey,"Use recorded start age. If missing, use baseline age plus 2 years."
+CHARLS,3,2015,Start / Follow-up,Harmonized CHARLS D,Covariates,sex,Sex,ragender,Subtract 1. Codes 1 and 2 become 0 and 1.
+CHARLS,3,2015,Start / Follow-up,Harmonized CHARLS D,Covariates,edu,Educational attainment,raeducl,"Retain only codes 1, 2 and 3."
+CHARLS,3,2015,Start / Follow-up,Harmonized CHARLS D,Covariates,marital,Married or partnered,r3mstat,"1, 2 or 3 becomes 1. 4, 5, 7 or 8 becomes 0."
+CHARLS,3,2015,Start / Follow-up,Harmonized CHARLS D,Covariates,income_q,Household income quartile,hh3itot,"Remove negative values. Use quartiles 1–4 of nonmissing income across the matched cohort at this wave before age, country and state restrictions. Include boundary ties in the lower quartile."
+CHARLS,3,2015,Start / Follow-up,Harmonized CHARLS D,Covariates,emp,Employment,r3lbrf_c,"Code 1 for nonworking (5, 6, 8), 2 for working (1, 2, 3, 4) and 3 for retired (7)."
+CHARLS,3,2015,Start / Follow-up,Harmonized CHARLS D,Covariates,smoke,Smoking,r3smokev r3smoken,"In order, assign 3 for current = 1, 2 for ever = 1 and current = 0, then 1 for ever = 0."
+CHARLS,3,2015,Start / Follow-up,Harmonized CHARLS D,Covariates,drink,Alcohol use,r3drinkl,Retain the wave-specific nonnegative code.
+CHARLS,3,2015,Start / Follow-up,Harmonized CHARLS D,Covariates,pa,Physical activity,r3vgact_c r3mdact_c,Score 1 if either vigorous or moderate activity has code 1. Otherwise score 0 if either has code 0. Leave other cases missing.
+CHARLS,3,2015,Start / Follow-up,Harmonized CHARLS D,Covariates,bmi_cat,Body mass index category,r3mbmi r2mbmi,"For missing or out-of-range wave 3 values, substitute wave 2. Accept 10–80 kg/m². Assign 1 below 25, 2 from 25 to below 30, and 3 from 30 upwards."
+CHARLS,3,2015,Start / Follow-up,Harmonized CHARLS D,Covariates,ncd,Chronic disease,r3hibpe r3diabe r3cancre r3lunge r3hearte r3stroke r3arthre,Any of the seven diseases coded 1 gives 1. Otherwise at least four zeros give 0. Leave other cases missing.
+CHARLS,3,2015,Start / Follow-up,Harmonized CHARLS D,Covariates,lonely,Loneliness,r3flonel,1–3 become 0 and 4 becomes 1.
+CHARLS,4,2018,Follow-up,Harmonized CHARLS D,Frailty index,FI01,Self-rated health,—,Unavailable in this definition. Exclude from the denominator.
+CHARLS,4,2018,Follow-up,Harmonized CHARLS D,Frailty index,FI02,Difficulty dressing,r4dressa,0 scores 0 and 1 scores 1.
+CHARLS,4,2018,Follow-up,Harmonized CHARLS D,Frailty index,FI03,Difficulty bathing,r4batha,0 scores 0 and 1 scores 1.
+CHARLS,4,2018,Follow-up,Harmonized CHARLS D,Frailty index,FI04,Difficulty eating,r4eata,0 scores 0 and 1 scores 1.
+CHARLS,4,2018,Follow-up,Harmonized CHARLS D,Frailty index,FI05,Difficulty getting into or out of bed,r4beda,0 scores 0 and 1 scores 1.
+CHARLS,4,2018,Follow-up,Harmonized CHARLS D,Frailty index,FI06,Difficulty using the toilet,r4toilta,0 scores 0 and 1 scores 1.
+CHARLS,4,2018,Follow-up,Harmonized CHARLS D,Frailty index,FI07,Difficulty managing money,r4moneya,0 scores 0 and 1 scores 1.
+CHARLS,4,2018,Follow-up,Harmonized CHARLS D,Frailty index,FI08,Difficulty taking medicines,r4medsa,0 scores 0 and 1 scores 1.
+CHARLS,4,2018,Follow-up,Harmonized CHARLS D,Frailty index,FI09,Difficulty shopping,r4shopa,0 scores 0 and 1 scores 1.
+CHARLS,4,2018,Follow-up,Harmonized CHARLS D,Frailty index,FI10,Difficulty preparing a meal,r4mealsa,0 scores 0 and 1 scores 1.
+CHARLS,4,2018,Follow-up,Harmonized CHARLS D,Frailty index,FI11,Difficulty walking,r4walk100a,0 scores 0 and 1 scores 1.
+CHARLS,4,2018,Follow-up,Harmonized CHARLS D,Frailty index,FI12,Difficulty rising from a chair,r4chaira,0 scores 0 and 1 scores 1.
+CHARLS,4,2018,Follow-up,Harmonized CHARLS D,Frailty index,FI13,Difficulty climbing several flights of stairs,r4climsa,0 scores 0 and 1 scores 1.
+CHARLS,4,2018,Follow-up,Harmonized CHARLS D,Frailty index,FI14,Difficulty stooping or kneeling,r4stoopa,0 scores 0 and 1 scores 1.
+CHARLS,4,2018,Follow-up,Harmonized CHARLS D,Frailty index,FI15,Difficulty lifting or carrying,r4lifta,0 scores 0 and 1 scores 1.
+CHARLS,4,2018,Follow-up,Harmonized CHARLS D,Frailty index,FI16,Difficulty picking up a coin,r4dimea,0 scores 0 and 1 scores 1.
+CHARLS,4,2018,Follow-up,Harmonized CHARLS D,Frailty index,FI17,Difficulty raising arms,r4armsa,0 scores 0 and 1 scores 1.
+CHARLS,4,2018,Follow-up,Harmonized CHARLS D,Frailty index,FI18,Hypertension,r4hibpe,0 scores 0 and 1 scores 1.
+CHARLS,4,2018,Follow-up,Harmonized CHARLS D,Frailty index,FI19,Diabetes,r4diabe,0 scores 0 and 1 scores 1.
+CHARLS,4,2018,Follow-up,Harmonized CHARLS D,Frailty index,FI20,Cancer,r4cancre,0 scores 0 and 1 scores 1.
+CHARLS,4,2018,Follow-up,Harmonized CHARLS D,Frailty index,FI21,Lung disease,r4lunge,0 scores 0 and 1 scores 1.
+CHARLS,4,2018,Follow-up,Harmonized CHARLS D,Frailty index,FI22,Heart disease,r4hearte,0 scores 0 and 1 scores 1.
+CHARLS,4,2018,Follow-up,Harmonized CHARLS D,Frailty index,FI23,Stroke,r4stroke,0 scores 0 and 1 scores 1.
+CHARLS,4,2018,Follow-up,Harmonized CHARLS D,Frailty index,FI24,Arthritis,r4arthre,0 scores 0 and 1 scores 1.
+CHARLS,4,2018,Follow-up,Harmonized CHARLS D,Frailty index,FI25,Depressed mood,r4depresl,1 or 2 scores 0. 3 or 4 scores 1.
+CHARLS,4,2018,Follow-up,Harmonized CHARLS D,Frailty index,FI26,Everything felt like an effort,r4effortl,1 or 2 scores 0. 3 or 4 scores 1.
+CHARLS,4,2018,Follow-up,Harmonized CHARLS D,Frailty index,FI27,Restless sleep,r4sleeprl,1 or 2 scores 0. 3 or 4 scores 1.
+CHARLS,4,2018,Follow-up,Harmonized CHARLS D,Frailty index,FI28,Unhappiness,r4whappyl,1 or 2 scores 1. 3 or 4 scores 0.
+CHARLS,4,2018,Follow-up,Harmonized CHARLS D,Frailty index,FI29,Lack of enjoyment,—,Unavailable in this definition. Exclude from the denominator.
+CHARLS,4,2018,Follow-up,Harmonized CHARLS D,Cognition,C1,Immediate recall,r4imrc,"Use the score from 0 to 10 inclusive. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 0.31156366755985765, 1.9040696719267367, 2.370994112329771."
+CHARLS,4,2018,Follow-up,Harmonized CHARLS D,Cognition,C2,Delayed recall,r4dlrc,"Use the score from 0 to 10 inclusive. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 0.10309953655050741, 2.6801214369232063, 3.6812085860522332."
+CHARLS,4,2018,Follow-up,Harmonized CHARLS D,Cognition,C3,Date orientation,r4mo r4dy r4yr r4dw,"Sum correct responses for month, day of month, year and weekday. Require all parts. Each scores 0 or 1. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 1.4090079182002508, 2.5432806964389454, 3.0339042213728353."
+CHARLS,4,2018,Follow-up,Harmonized CHARLS D,State inputs,norms,Education for cognitive norms,raeducl,"0 or 1 maps to group 1, 2 to group 2 and 3 to group 3."
+CHARLS,4,2018,Follow-up,Harmonized CHARLS D,State inputs,interview,Interview in this wave,inw4,Require 1 for a living state.
+CHARLS,4,2018,Follow-up,Harmonized CHARLS D,Diagnostic exclusion,diagnosis,Memory-related disease,r4memrye,Require 0 for every listed field. A positive or missing value leaves the state unassigned.
+CHARLS,4,2018,Follow-up,Derived from the listed state inputs,State inputs,state,Living state,—,"Of 27 available deficits, require at least 24. Divide the sum by the valid count. Round to 12 decimal places. Frailty requires an index of at least 0.25. Require an education group and all three tests. Cognitive impairment requires at least two scores strictly below their cohort, wave and group means minus 1.5 standard deviations. State equals the frailty indicator plus twice the cognitive impairment indicator."
+CHARLS,4,2018,Follow-up,Harmonized CHARLS D,Mortality,status,Interview status,r4iwstat,"At follow-up, codes 5 or 6 indicate death and override any living state."
+CHARLS,4,2018,Follow-up,Harmonized CHARLS D,Mortality,year,Year of death,radyear,"If no living state is available and the year of death is at or before the nominal interval end year, assign death."
+ELSA,6,2012,History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI01,Self-rated health,r6shlt,"Codes 1, 2, 3, 4, 5 score 0, 0.25, 0.50, 0.75, 1 respectively."
+ELSA,6,2012,History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI02,Difficulty dressing,r6dressa,0 scores 0 and 1 scores 1.
+ELSA,6,2012,History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI03,Difficulty bathing,r6batha,0 scores 0 and 1 scores 1.
+ELSA,6,2012,History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI04,Difficulty eating,r6eata,0 scores 0 and 1 scores 1.
+ELSA,6,2012,History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI05,Difficulty getting into or out of bed,r6beda,0 scores 0 and 1 scores 1.
+ELSA,6,2012,History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI06,Difficulty using the toilet,r6toilta,0 scores 0 and 1 scores 1.
+ELSA,6,2012,History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI07,Difficulty managing money,r6moneya,0 scores 0 and 1 scores 1.
+ELSA,6,2012,History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI08,Difficulty taking medicines,r6medsa,0 scores 0 and 1 scores 1.
+ELSA,6,2012,History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI09,Difficulty shopping,r6shopa,0 scores 0 and 1 scores 1.
+ELSA,6,2012,History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI10,Difficulty preparing a meal,r6mealsa,0 scores 0 and 1 scores 1.
+ELSA,6,2012,History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI11,Difficulty walking,r6walk100a,0 scores 0 and 1 scores 1.
+ELSA,6,2012,History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI12,Difficulty rising from a chair,r6chaira,0 scores 0 and 1 scores 1.
+ELSA,6,2012,History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI13,Difficulty climbing several flights of stairs,r6climsa,0 scores 0 and 1 scores 1.
+ELSA,6,2012,History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI14,Difficulty stooping or kneeling,r6stoopa,0 scores 0 and 1 scores 1.
+ELSA,6,2012,History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI15,Difficulty lifting or carrying,r6lifta,0 scores 0 and 1 scores 1.
+ELSA,6,2012,History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI16,Difficulty picking up a coin,r6dimea,0 scores 0 and 1 scores 1.
+ELSA,6,2012,History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI17,Difficulty raising arms,r6armsa,0 scores 0 and 1 scores 1.
+ELSA,6,2012,History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI18,Hypertension,r6hibpe,0 scores 0 and 1 scores 1.
+ELSA,6,2012,History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI19,Diabetes,r6diabe,0 scores 0 and 1 scores 1.
+ELSA,6,2012,History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI20,Cancer,r6cancre,0 scores 0 and 1 scores 1.
+ELSA,6,2012,History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI21,Lung disease,r6lunge,0 scores 0 and 1 scores 1.
+ELSA,6,2012,History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI22,Heart disease,r6hearte,0 scores 0 and 1 scores 1.
+ELSA,6,2012,History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI23,Stroke,r6stroke,0 scores 0 and 1 scores 1.
+ELSA,6,2012,History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI24,Arthritis,r6arthre,0 scores 0 and 1 scores 1.
+ELSA,6,2012,History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI25,Depressed mood,r6depres,0 scores 0 and 1 scores 1.
+ELSA,6,2012,History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI26,Everything felt like an effort,r6effort,0 scores 0 and 1 scores 1.
+ELSA,6,2012,History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI27,Restless sleep,r6sleepr,0 scores 0 and 1 scores 1.
+ELSA,6,2012,History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI28,Unhappiness,r6whappy,Reverse the positive item. 0 scores 1 and 1 scores 0.
+ELSA,6,2012,History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI29,Lack of enjoyment,r6enlife,Reverse the positive item. 0 scores 1 and 1 scores 0.
+ELSA,6,2012,History,"Harmonized ELSA H, UKDS 5050",Cognition,C1,Immediate recall,r6imrc,"Use the score from 0 to 10 inclusive. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 2.423243350724449, 3.786555169652204, 4.354005108874701."
+ELSA,6,2012,History,"Harmonized ELSA H, UKDS 5050",Cognition,C2,Delayed recall,r6dlrc,"Use the score from 0 to 10 inclusive. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 0.8664990271957764, 2.2176318328513216, 2.752566993030432."
+ELSA,6,2012,History,"Harmonized ELSA H, UKDS 5050",Cognition,C3,Date orientation,r6mo r6dy r6yr r6dw,"Sum correct responses for month, day of month, year and weekday. Require all parts. Each scores 0 or 1. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 2.6998439346464, 3.119337266278548, 3.383637218455771."
+ELSA,6,2012,History,"Harmonized ELSA H, UKDS 5050",State inputs,norms,Education for cognitive norms,raeducl,"Use groups 1, 2 and 3 as recorded."
+ELSA,6,2012,History,"Harmonized ELSA H, UKDS 5050",State inputs,interview,Interview in this wave,inw6,Require 1 for a living state.
+ELSA,6,2012,History,"Harmonized ELSA H, UKDS 5050",Diagnostic exclusion,diagnosis,Dementia or Parkinson’s disease,r6alzdeme r6parkine,Require 0 for every listed field. A positive or missing value leaves the state unassigned.
+ELSA,6,2012,History,Derived from the listed state inputs,State inputs,state,Living state,—,"Of 29 available deficits, require at least 24. Divide the sum by the valid count. Round to 12 decimal places. Frailty requires an index of at least 0.25. Require an education group and all three tests. Cognitive impairment requires at least two scores strictly below their cohort, wave and group means minus 1.5 standard deviations. State equals the frailty indicator plus twice the cognitive impairment indicator."
+ELSA,6,2012,History,ELSA core questionnaire,Engagement,soc,Social participation,scorg01 scorg03 scorg04 scorg06 scorg07 scorg08 scorg09,"Require 0 or 1 on the first six fields (political, religious, charitable, social, sports and other groups). Any membership scores 1, otherwise 0. The final field denotes none and is outside the sum."
+ELSA,6,2012,History,ELSA core questionnaire,Engagement,dig,Digital or remote contact,scint,Internet or email use. Map frequencies 1–3 to 1 and 4–6 to 0.
+ELSA,7,2014,Baseline start / History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI01,Self-rated health,r7shlt,"Codes 1, 2, 3, 4, 5 score 0, 0.25, 0.50, 0.75, 1 respectively."
+ELSA,7,2014,Baseline start / History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI02,Difficulty dressing,r7dressa,0 scores 0 and 1 scores 1.
+ELSA,7,2014,Baseline start / History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI03,Difficulty bathing,r7batha,0 scores 0 and 1 scores 1.
+ELSA,7,2014,Baseline start / History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI04,Difficulty eating,r7eata,0 scores 0 and 1 scores 1.
+ELSA,7,2014,Baseline start / History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI05,Difficulty getting into or out of bed,r7beda,0 scores 0 and 1 scores 1.
+ELSA,7,2014,Baseline start / History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI06,Difficulty using the toilet,r7toilta,0 scores 0 and 1 scores 1.
+ELSA,7,2014,Baseline start / History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI07,Difficulty managing money,r7moneya,0 scores 0 and 1 scores 1.
+ELSA,7,2014,Baseline start / History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI08,Difficulty taking medicines,r7medsa,0 scores 0 and 1 scores 1.
+ELSA,7,2014,Baseline start / History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI09,Difficulty shopping,r7shopa,0 scores 0 and 1 scores 1.
+ELSA,7,2014,Baseline start / History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI10,Difficulty preparing a meal,r7mealsa,0 scores 0 and 1 scores 1.
+ELSA,7,2014,Baseline start / History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI11,Difficulty walking,r7walk100a,0 scores 0 and 1 scores 1.
+ELSA,7,2014,Baseline start / History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI12,Difficulty rising from a chair,r7chaira,0 scores 0 and 1 scores 1.
+ELSA,7,2014,Baseline start / History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI13,Difficulty climbing several flights of stairs,r7climsa,0 scores 0 and 1 scores 1.
+ELSA,7,2014,Baseline start / History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI14,Difficulty stooping or kneeling,r7stoopa,0 scores 0 and 1 scores 1.
+ELSA,7,2014,Baseline start / History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI15,Difficulty lifting or carrying,r7lifta,0 scores 0 and 1 scores 1.
+ELSA,7,2014,Baseline start / History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI16,Difficulty picking up a coin,r7dimea,0 scores 0 and 1 scores 1.
+ELSA,7,2014,Baseline start / History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI17,Difficulty raising arms,r7armsa,0 scores 0 and 1 scores 1.
+ELSA,7,2014,Baseline start / History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI18,Hypertension,r7hibpe,0 scores 0 and 1 scores 1.
+ELSA,7,2014,Baseline start / History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI19,Diabetes,r7diabe,0 scores 0 and 1 scores 1.
+ELSA,7,2014,Baseline start / History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI20,Cancer,r7cancre,0 scores 0 and 1 scores 1.
+ELSA,7,2014,Baseline start / History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI21,Lung disease,r7lunge,0 scores 0 and 1 scores 1.
+ELSA,7,2014,Baseline start / History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI22,Heart disease,r7hearte,0 scores 0 and 1 scores 1.
+ELSA,7,2014,Baseline start / History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI23,Stroke,r7stroke,0 scores 0 and 1 scores 1.
+ELSA,7,2014,Baseline start / History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI24,Arthritis,r7arthre,0 scores 0 and 1 scores 1.
+ELSA,7,2014,Baseline start / History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI25,Depressed mood,r7depres,0 scores 0 and 1 scores 1.
+ELSA,7,2014,Baseline start / History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI26,Everything felt like an effort,r7effort,0 scores 0 and 1 scores 1.
+ELSA,7,2014,Baseline start / History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI27,Restless sleep,r7sleepr,0 scores 0 and 1 scores 1.
+ELSA,7,2014,Baseline start / History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI28,Unhappiness,r7whappy,Reverse the positive item. 0 scores 1 and 1 scores 0.
+ELSA,7,2014,Baseline start / History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI29,Lack of enjoyment,r7enlife,Reverse the positive item. 0 scores 1 and 1 scores 0.
+ELSA,7,2014,Baseline start / History,"Harmonized ELSA H, UKDS 5050",Cognition,C1,Immediate recall,r7imrc,"Use the score from 0 to 10 inclusive. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 2.4911641355314202, 3.6888699004576955, 4.382244499910032."
+ELSA,7,2014,Baseline start / History,"Harmonized ELSA H, UKDS 5050",Cognition,C2,Delayed recall,r7dlrc,"Use the score from 0 to 10 inclusive. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 0.5801740158049111, 1.9059797517130836, 2.5135871124363893."
+ELSA,7,2014,Baseline start / History,"Harmonized ELSA H, UKDS 5050",Cognition,C3,Date orientation,r7mo r7dy r7yr r7dw,"Sum correct responses for month, day of month, year and weekday. Require all parts. Each scores 0 or 1. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 2.738653482513412, 3.1076695871348163, 3.3429372042284293."
+ELSA,7,2014,Baseline start / History,"Harmonized ELSA H, UKDS 5050",State inputs,norms,Education for cognitive norms,raeducl,"Use groups 1, 2 and 3 as recorded."
+ELSA,7,2014,Baseline start / History,"Harmonized ELSA H, UKDS 5050",State inputs,interview,Interview in this wave,inw7,Require 1 for a living state.
+ELSA,7,2014,Baseline start / History,"Harmonized ELSA H, UKDS 5050",Diagnostic exclusion,diagnosis,Dementia or Parkinson’s disease,r7alzdeme r7parkine,Require 0 for every listed field. A positive or missing value leaves the state unassigned.
+ELSA,7,2014,Baseline start / History,Derived from the listed state inputs,State inputs,state,Living state,—,"Of 29 available deficits, require at least 24. Divide the sum by the valid count. Round to 12 decimal places. Frailty requires an index of at least 0.25. Require an education group and all three tests. Cognitive impairment requires at least two scores strictly below their cohort, wave and group means minus 1.5 standard deviations. State equals the frailty indicator plus twice the cognitive impairment indicator."
+ELSA,7,2014,Baseline start / History,"Harmonized ELSA H, UKDS 5050",Mortality,status,Interview status,r7iwstat,No death linkage. Code 9 is unknown. Do not infer death from non-interview.
+ELSA,7,2014,Baseline start / History,"Harmonized ELSA H, UKDS 5050",Mortality,year,Year of death,—,No linked death year.
+ELSA,7,2014,Baseline start / History,ELSA core questionnaire,Engagement,soc,Social participation,scorg01 scorg03 scorg04 scorg06 scorg07 scorg08 scorg09,"Require 0 or 1 on the first six fields (political, religious, charitable, social, sports and other groups). Any membership scores 1, otherwise 0. The final field denotes none and is outside the sum."
+ELSA,7,2014,Baseline start / History,ELSA core questionnaire,Engagement,dig,Digital or remote contact,scint,Internet or email use. Map frequencies 1–3 to 1 and 4–6 to 0.
+ELSA,7,2014,Baseline start / History,"Harmonized ELSA H, UKDS 5050",Covariates,age,Age in years,r7agey,Use recorded start age.
+ELSA,7,2014,Baseline start / History,"Harmonized ELSA H, UKDS 5050",Covariates,sex,Sex,ragender,Subtract 1. Codes 1 and 2 become 0 and 1.
+ELSA,7,2014,Baseline start / History,"Harmonized ELSA H, UKDS 5050",Covariates,edu,Educational attainment,raeducl,"Retain only codes 1, 2 and 3."
+ELSA,7,2014,Baseline start / History,"Harmonized ELSA H, UKDS 5050",Covariates,marital,Married or partnered,r7mstat,"1, 2 or 3 becomes 1. 4, 5, 7 or 8 becomes 0."
+ELSA,7,2014,Baseline start / History,"Harmonized ELSA H, UKDS 5050",Covariates,income_q,Household income quartile,h7itot,"Remove negative values. Use quartiles 1–4 of nonmissing income across the matched cohort at this wave before age, country and state restrictions. Include boundary ties in the lower quartile."
+ELSA,7,2014,Baseline start / History,"Harmonized ELSA H, UKDS 5050",Covariates,emp,Employment,r7lbrf_e,"Code 1 for nonworking (3, 6, 7), 2 for working (1, 2) and 3 for retired (4, 5)."
+ELSA,7,2014,Baseline start / History,"Harmonized ELSA H, UKDS 5050",Covariates,smoke,Smoking,r7smokev r7smoken,"In order, assign 3 for current = 1, 2 for ever = 1 and current = 0, then 1 for ever = 0."
+ELSA,7,2014,Baseline start / History,"Harmonized ELSA H, UKDS 5050",Covariates,drink,Alcohol use,r7drink,Retain the wave-specific nonnegative code.
+ELSA,7,2014,Baseline start / History,"Harmonized ELSA H, UKDS 5050",Covariates,pa,Physical activity,r7vgactx_e r7mdactx_e,Score 1 if either vigorous or moderate activity has code 1–4. Otherwise score 0 if either has code 5. Leave other cases missing.
+ELSA,7,2014,Baseline start / History,"Harmonized ELSA H, UKDS 5050",Covariates,bmi_cat,Body mass index category,r6mbmi,"Use measured body mass index from wave 6. Accept 10–80 kg/m². Assign 1 below 25, 2 from 25 to below 30, and 3 from 30 upwards."
+ELSA,7,2014,Baseline start / History,"Harmonized ELSA H, UKDS 5050",Covariates,ncd,Chronic disease,r7hibpe r7diabe r7cancre r7lunge r7hearte r7stroke r7arthre,Any of the seven diseases coded 1 gives 1. Otherwise at least four zeros give 0. Leave other cases missing.
+ELSA,7,2014,Baseline start / History,"Harmonized ELSA H, UKDS 5050",Covariates,lonely,Loneliness,r7lonely,1 becomes 0 and values above 1 become 1. Exclude values below 1.
+ELSA,8,2016,Start / Follow-up / History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI01,Self-rated health,r8shlt,"Codes 1, 2, 3, 4, 5 score 0, 0.25, 0.50, 0.75, 1 respectively."
+ELSA,8,2016,Start / Follow-up / History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI02,Difficulty dressing,r8dressa,0 scores 0 and 1 scores 1.
+ELSA,8,2016,Start / Follow-up / History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI03,Difficulty bathing,r8batha,0 scores 0 and 1 scores 1.
+ELSA,8,2016,Start / Follow-up / History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI04,Difficulty eating,r8eata,0 scores 0 and 1 scores 1.
+ELSA,8,2016,Start / Follow-up / History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI05,Difficulty getting into or out of bed,r8beda,0 scores 0 and 1 scores 1.
+ELSA,8,2016,Start / Follow-up / History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI06,Difficulty using the toilet,r8toilta,0 scores 0 and 1 scores 1.
+ELSA,8,2016,Start / Follow-up / History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI07,Difficulty managing money,r8moneya,0 scores 0 and 1 scores 1.
+ELSA,8,2016,Start / Follow-up / History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI08,Difficulty taking medicines,r8medsa,0 scores 0 and 1 scores 1.
+ELSA,8,2016,Start / Follow-up / History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI09,Difficulty shopping,r8shopa,0 scores 0 and 1 scores 1.
+ELSA,8,2016,Start / Follow-up / History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI10,Difficulty preparing a meal,r8mealsa,0 scores 0 and 1 scores 1.
+ELSA,8,2016,Start / Follow-up / History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI11,Difficulty walking,r8walk100a,0 scores 0 and 1 scores 1.
+ELSA,8,2016,Start / Follow-up / History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI12,Difficulty rising from a chair,r8chaira,0 scores 0 and 1 scores 1.
+ELSA,8,2016,Start / Follow-up / History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI13,Difficulty climbing several flights of stairs,r8climsa,0 scores 0 and 1 scores 1.
+ELSA,8,2016,Start / Follow-up / History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI14,Difficulty stooping or kneeling,r8stoopa,0 scores 0 and 1 scores 1.
+ELSA,8,2016,Start / Follow-up / History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI15,Difficulty lifting or carrying,r8lifta,0 scores 0 and 1 scores 1.
+ELSA,8,2016,Start / Follow-up / History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI16,Difficulty picking up a coin,r8dimea,0 scores 0 and 1 scores 1.
+ELSA,8,2016,Start / Follow-up / History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI17,Difficulty raising arms,r8armsa,0 scores 0 and 1 scores 1.
+ELSA,8,2016,Start / Follow-up / History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI18,Hypertension,r8hibpe,0 scores 0 and 1 scores 1.
+ELSA,8,2016,Start / Follow-up / History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI19,Diabetes,r8diabe,0 scores 0 and 1 scores 1.
+ELSA,8,2016,Start / Follow-up / History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI20,Cancer,r8cancre,0 scores 0 and 1 scores 1.
+ELSA,8,2016,Start / Follow-up / History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI21,Lung disease,r8lunge,0 scores 0 and 1 scores 1.
+ELSA,8,2016,Start / Follow-up / History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI22,Heart disease,r8hearte,0 scores 0 and 1 scores 1.
+ELSA,8,2016,Start / Follow-up / History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI23,Stroke,r8stroke,0 scores 0 and 1 scores 1.
+ELSA,8,2016,Start / Follow-up / History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI24,Arthritis,r8arthre,0 scores 0 and 1 scores 1.
+ELSA,8,2016,Start / Follow-up / History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI25,Depressed mood,r8depres,0 scores 0 and 1 scores 1.
+ELSA,8,2016,Start / Follow-up / History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI26,Everything felt like an effort,r8effort,0 scores 0 and 1 scores 1.
+ELSA,8,2016,Start / Follow-up / History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI27,Restless sleep,r8sleepr,0 scores 0 and 1 scores 1.
+ELSA,8,2016,Start / Follow-up / History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI28,Unhappiness,r8whappy,Reverse the positive item. 0 scores 1 and 1 scores 0.
+ELSA,8,2016,Start / Follow-up / History,"Harmonized ELSA H, UKDS 5050",Frailty index,FI29,Lack of enjoyment,r8enlife,Reverse the positive item. 0 scores 1 and 1 scores 0.
+ELSA,8,2016,Start / Follow-up / History,"Harmonized ELSA H, UKDS 5050",Cognition,C1,Immediate recall,r8imrc,"Use the score from 0 to 10 inclusive. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 2.609792967794323, 3.826965492564601, 4.2401745747482025."
+ELSA,8,2016,Start / Follow-up / History,"Harmonized ELSA H, UKDS 5050",Cognition,C2,Delayed recall,r8dlrc,"Use the score from 0 to 10 inclusive. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 0.4131218843786195, 1.8618725417952162, 2.510661708338672."
+ELSA,8,2016,Start / Follow-up / History,"Harmonized ELSA H, UKDS 5050",Cognition,C3,Date orientation,r8mo r8dy r8yr r8dw,"Sum correct responses for month, day of month, year and weekday. Require all parts. Each scores 0 or 1. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 2.6872783846606065, 3.0447491368040907, 3.2402875182776407."
+ELSA,8,2016,Start / Follow-up / History,"Harmonized ELSA H, UKDS 5050",State inputs,norms,Education for cognitive norms,raeducl,"Use groups 1, 2 and 3 as recorded."
+ELSA,8,2016,Start / Follow-up / History,"Harmonized ELSA H, UKDS 5050",State inputs,interview,Interview in this wave,inw8,Require 1 for a living state.
+ELSA,8,2016,Start / Follow-up / History,"Harmonized ELSA H, UKDS 5050",Diagnostic exclusion,diagnosis,Dementia or Parkinson’s disease,r8alzdeme r8parkine,Require 0 for every listed field. A positive or missing value leaves the state unassigned.
+ELSA,8,2016,Start / Follow-up / History,Derived from the listed state inputs,State inputs,state,Living state,—,"Of 29 available deficits, require at least 24. Divide the sum by the valid count. Round to 12 decimal places. Frailty requires an index of at least 0.25. Require an education group and all three tests. Cognitive impairment requires at least two scores strictly below their cohort, wave and group means minus 1.5 standard deviations. State equals the frailty indicator plus twice the cognitive impairment indicator."
+ELSA,8,2016,Start / Follow-up / History,"Harmonized ELSA H, UKDS 5050",Mortality,status,Interview status,r8iwstat,No death linkage. Code 9 is unknown. Do not infer death from non-interview.
+ELSA,8,2016,Start / Follow-up / History,"Harmonized ELSA H, UKDS 5050",Mortality,year,Year of death,—,No linked death year.
+ELSA,8,2016,Start / Follow-up / History,ELSA core questionnaire,Engagement,soc,Social participation,scorgpo scorgrl scorgch scorgsc scorgsp scorg95 scorg96,"Require 0 or 1 on the first six fields (political, religious, charitable, social, sports and other groups). Any membership scores 1, otherwise 0. The final field denotes none and is outside the sum."
+ELSA,8,2016,Start / Follow-up / History,ELSA core questionnaire,Engagement,dig,Digital or remote contact,scint,Internet or email use. Map frequencies 1–3 to 1 and 4–6 to 0.
+ELSA,8,2016,Start / Follow-up / History,"Harmonized ELSA H, UKDS 5050",Covariates,age,Age in years,r8agey r7agey,"Use recorded start age. If missing, use baseline age plus 2 years."
+ELSA,8,2016,Start / Follow-up / History,"Harmonized ELSA H, UKDS 5050",Covariates,sex,Sex,ragender,Subtract 1. Codes 1 and 2 become 0 and 1.
+ELSA,8,2016,Start / Follow-up / History,"Harmonized ELSA H, UKDS 5050",Covariates,edu,Educational attainment,raeducl,"Retain only codes 1, 2 and 3."
+ELSA,8,2016,Start / Follow-up / History,"Harmonized ELSA H, UKDS 5050",Covariates,marital,Married or partnered,r8mstat,"1, 2 or 3 becomes 1. 4, 5, 7 or 8 becomes 0."
+ELSA,8,2016,Start / Follow-up / History,"Harmonized ELSA H, UKDS 5050",Covariates,income_q,Household income quartile,h8itot,"Remove negative values. Use quartiles 1–4 of nonmissing income across the matched cohort at this wave before age, country and state restrictions. Include boundary ties in the lower quartile."
+ELSA,8,2016,Start / Follow-up / History,"Harmonized ELSA H, UKDS 5050",Covariates,emp,Employment,r8lbrf_e,"Code 1 for nonworking (3, 6, 7), 2 for working (1, 2) and 3 for retired (4, 5)."
+ELSA,8,2016,Start / Follow-up / History,"Harmonized ELSA H, UKDS 5050",Covariates,smoke,Smoking,r8smokev r8smoken,"In order, assign 3 for current = 1, 2 for ever = 1 and current = 0, then 1 for ever = 0."
+ELSA,8,2016,Start / Follow-up / History,"Harmonized ELSA H, UKDS 5050",Covariates,drink,Alcohol use,r8drink,Retain the wave-specific nonnegative code.
+ELSA,8,2016,Start / Follow-up / History,"Harmonized ELSA H, UKDS 5050",Covariates,pa,Physical activity,r8vgactx_e r8mdactx_e,Score 1 if either vigorous or moderate activity has code 1–4. Otherwise score 0 if either has code 5. Leave other cases missing.
+ELSA,8,2016,Start / Follow-up / History,"Harmonized ELSA H, UKDS 5050",Covariates,bmi_cat,Body mass index category,r8mbmi,"Use measured body mass index from wave 8. Accept 10–80 kg/m². Assign 1 below 25, 2 from 25 to below 30, and 3 from 30 upwards."
+ELSA,8,2016,Start / Follow-up / History,"Harmonized ELSA H, UKDS 5050",Covariates,ncd,Chronic disease,r8hibpe r8diabe r8cancre r8lunge r8hearte r8stroke r8arthre,Any of the seven diseases coded 1 gives 1. Otherwise at least four zeros give 0. Leave other cases missing.
+ELSA,8,2016,Start / Follow-up / History,"Harmonized ELSA H, UKDS 5050",Covariates,lonely,Loneliness,r8lonely,1 becomes 0 and values above 1 become 1. Exclude values below 1.
+ELSA,9,2018,Start / Follow-up,"Harmonized ELSA H, UKDS 5050",Frailty index,FI01,Self-rated health,r9shlt,"Codes 1, 2, 3, 4, 5 score 0, 0.25, 0.50, 0.75, 1 respectively."
+ELSA,9,2018,Start / Follow-up,"Harmonized ELSA H, UKDS 5050",Frailty index,FI02,Difficulty dressing,r9dressa,0 scores 0 and 1 scores 1.
+ELSA,9,2018,Start / Follow-up,"Harmonized ELSA H, UKDS 5050",Frailty index,FI03,Difficulty bathing,r9batha,0 scores 0 and 1 scores 1.
+ELSA,9,2018,Start / Follow-up,"Harmonized ELSA H, UKDS 5050",Frailty index,FI04,Difficulty eating,r9eata,0 scores 0 and 1 scores 1.
+ELSA,9,2018,Start / Follow-up,"Harmonized ELSA H, UKDS 5050",Frailty index,FI05,Difficulty getting into or out of bed,r9beda,0 scores 0 and 1 scores 1.
+ELSA,9,2018,Start / Follow-up,"Harmonized ELSA H, UKDS 5050",Frailty index,FI06,Difficulty using the toilet,r9toilta,0 scores 0 and 1 scores 1.
+ELSA,9,2018,Start / Follow-up,"Harmonized ELSA H, UKDS 5050",Frailty index,FI07,Difficulty managing money,r9moneya,0 scores 0 and 1 scores 1.
+ELSA,9,2018,Start / Follow-up,"Harmonized ELSA H, UKDS 5050",Frailty index,FI08,Difficulty taking medicines,r9medsa,0 scores 0 and 1 scores 1.
+ELSA,9,2018,Start / Follow-up,"Harmonized ELSA H, UKDS 5050",Frailty index,FI09,Difficulty shopping,r9shopa,0 scores 0 and 1 scores 1.
+ELSA,9,2018,Start / Follow-up,"Harmonized ELSA H, UKDS 5050",Frailty index,FI10,Difficulty preparing a meal,r9mealsa,0 scores 0 and 1 scores 1.
+ELSA,9,2018,Start / Follow-up,"Harmonized ELSA H, UKDS 5050",Frailty index,FI11,Difficulty walking,r9walk100a,0 scores 0 and 1 scores 1.
+ELSA,9,2018,Start / Follow-up,"Harmonized ELSA H, UKDS 5050",Frailty index,FI12,Difficulty rising from a chair,r9chaira,0 scores 0 and 1 scores 1.
+ELSA,9,2018,Start / Follow-up,"Harmonized ELSA H, UKDS 5050",Frailty index,FI13,Difficulty climbing several flights of stairs,r9climsa,0 scores 0 and 1 scores 1.
+ELSA,9,2018,Start / Follow-up,"Harmonized ELSA H, UKDS 5050",Frailty index,FI14,Difficulty stooping or kneeling,r9stoopa,0 scores 0 and 1 scores 1.
+ELSA,9,2018,Start / Follow-up,"Harmonized ELSA H, UKDS 5050",Frailty index,FI15,Difficulty lifting or carrying,r9lifta,0 scores 0 and 1 scores 1.
+ELSA,9,2018,Start / Follow-up,"Harmonized ELSA H, UKDS 5050",Frailty index,FI16,Difficulty picking up a coin,r9dimea,0 scores 0 and 1 scores 1.
+ELSA,9,2018,Start / Follow-up,"Harmonized ELSA H, UKDS 5050",Frailty index,FI17,Difficulty raising arms,r9armsa,0 scores 0 and 1 scores 1.
+ELSA,9,2018,Start / Follow-up,"Harmonized ELSA H, UKDS 5050",Frailty index,FI18,Hypertension,r9hibpe,0 scores 0 and 1 scores 1.
+ELSA,9,2018,Start / Follow-up,"Harmonized ELSA H, UKDS 5050",Frailty index,FI19,Diabetes,r9diabe,0 scores 0 and 1 scores 1.
+ELSA,9,2018,Start / Follow-up,"Harmonized ELSA H, UKDS 5050",Frailty index,FI20,Cancer,r9cancre,0 scores 0 and 1 scores 1.
+ELSA,9,2018,Start / Follow-up,"Harmonized ELSA H, UKDS 5050",Frailty index,FI21,Lung disease,r9lunge,0 scores 0 and 1 scores 1.
+ELSA,9,2018,Start / Follow-up,"Harmonized ELSA H, UKDS 5050",Frailty index,FI22,Heart disease,r9hearte,0 scores 0 and 1 scores 1.
+ELSA,9,2018,Start / Follow-up,"Harmonized ELSA H, UKDS 5050",Frailty index,FI23,Stroke,r9stroke,0 scores 0 and 1 scores 1.
+ELSA,9,2018,Start / Follow-up,"Harmonized ELSA H, UKDS 5050",Frailty index,FI24,Arthritis,r9arthre,0 scores 0 and 1 scores 1.
+ELSA,9,2018,Start / Follow-up,"Harmonized ELSA H, UKDS 5050",Frailty index,FI25,Depressed mood,r9depres,0 scores 0 and 1 scores 1.
+ELSA,9,2018,Start / Follow-up,"Harmonized ELSA H, UKDS 5050",Frailty index,FI26,Everything felt like an effort,r9effort,0 scores 0 and 1 scores 1.
+ELSA,9,2018,Start / Follow-up,"Harmonized ELSA H, UKDS 5050",Frailty index,FI27,Restless sleep,r9sleepr,0 scores 0 and 1 scores 1.
+ELSA,9,2018,Start / Follow-up,"Harmonized ELSA H, UKDS 5050",Frailty index,FI28,Unhappiness,r9whappy,Reverse the positive item. 0 scores 1 and 1 scores 0.
+ELSA,9,2018,Start / Follow-up,"Harmonized ELSA H, UKDS 5050",Frailty index,FI29,Lack of enjoyment,r9enlife,Reverse the positive item. 0 scores 1 and 1 scores 0.
+ELSA,9,2018,Start / Follow-up,"Harmonized ELSA H, UKDS 5050",Cognition,C1,Immediate recall,r9imrc,"Use the score from 0 to 10 inclusive. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 2.6643815840165503, 3.789819603225488, 4.408278843709255."
+ELSA,9,2018,Start / Follow-up,"Harmonized ELSA H, UKDS 5050",Cognition,C2,Delayed recall,r9dlrc,"Use the score from 0 to 10 inclusive. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 0.5464391343905932, 1.9473057121579709, 2.711223873150158."
+ELSA,9,2018,Start / Follow-up,"Harmonized ELSA H, UKDS 5050",Cognition,C3,Date orientation,r9mo r9dy r9yr r9dw,"Sum correct responses for month, day of month, year and weekday. Require all parts. Each scores 0 or 1. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 2.801318781255189, 3.1036004567123765, 3.260803772188993."
+ELSA,9,2018,Start / Follow-up,"Harmonized ELSA H, UKDS 5050",State inputs,norms,Education for cognitive norms,raeducl,"Use groups 1, 2 and 3 as recorded."
+ELSA,9,2018,Start / Follow-up,"Harmonized ELSA H, UKDS 5050",State inputs,interview,Interview in this wave,inw9,Require 1 for a living state.
+ELSA,9,2018,Start / Follow-up,"Harmonized ELSA H, UKDS 5050",Diagnostic exclusion,diagnosis,Dementia or Parkinson’s disease,r9alzdeme r9parkine,Require 0 for every listed field. A positive or missing value leaves the state unassigned.
+ELSA,9,2018,Start / Follow-up,Derived from the listed state inputs,State inputs,state,Living state,—,"Of 29 available deficits, require at least 24. Divide the sum by the valid count. Round to 12 decimal places. Frailty requires an index of at least 0.25. Require an education group and all three tests. Cognitive impairment requires at least two scores strictly below their cohort, wave and group means minus 1.5 standard deviations. State equals the frailty indicator plus twice the cognitive impairment indicator."
+ELSA,9,2018,Start / Follow-up,"Harmonized ELSA H, UKDS 5050",Mortality,status,Interview status,r9iwstat,No death linkage. Code 9 is unknown. Do not infer death from non-interview.
+ELSA,9,2018,Start / Follow-up,"Harmonized ELSA H, UKDS 5050",Mortality,year,Year of death,—,No linked death year.
+ELSA,9,2018,Start / Follow-up,ELSA core questionnaire,Engagement,soc,Social participation,scorgpo scorgrl scorgch scorgsc scorgsp scorg95 scorg96,"Require 0 or 1 on the first six fields (political, religious, charitable, social, sports and other groups). Any membership scores 1, otherwise 0. The final field denotes none and is outside the sum."
+ELSA,9,2018,Start / Follow-up,ELSA core questionnaire,Engagement,dig,Digital or remote contact,scint,Internet or email use. Map frequencies 1–3 to 1 and 4–6 to 0.
+ELSA,9,2018,Start / Follow-up,"Harmonized ELSA H, UKDS 5050",Covariates,age,Age in years,r9agey r7agey,"Use recorded start age. If missing, use baseline age plus 4 years."
+ELSA,9,2018,Start / Follow-up,"Harmonized ELSA H, UKDS 5050",Covariates,sex,Sex,ragender,Subtract 1. Codes 1 and 2 become 0 and 1.
+ELSA,9,2018,Start / Follow-up,"Harmonized ELSA H, UKDS 5050",Covariates,edu,Educational attainment,raeducl,"Retain only codes 1, 2 and 3."
+ELSA,9,2018,Start / Follow-up,"Harmonized ELSA H, UKDS 5050",Covariates,marital,Married or partnered,r9mstat,"1, 2 or 3 becomes 1. 4, 5, 7 or 8 becomes 0."
+ELSA,9,2018,Start / Follow-up,"Harmonized ELSA H, UKDS 5050",Covariates,income_q,Household income quartile,h9itot,"Remove negative values. Use quartiles 1–4 of nonmissing income across the matched cohort at this wave before age, country and state restrictions. Include boundary ties in the lower quartile."
+ELSA,9,2018,Start / Follow-up,"Harmonized ELSA H, UKDS 5050",Covariates,emp,Employment,r9lbrf_e,"Code 1 for nonworking (3, 6, 7), 2 for working (1, 2) and 3 for retired (4, 5)."
+ELSA,9,2018,Start / Follow-up,"Harmonized ELSA H, UKDS 5050",Covariates,smoke,Smoking,r9smokev r9smoken,"In order, assign 3 for current = 1, 2 for ever = 1 and current = 0, then 1 for ever = 0."
+ELSA,9,2018,Start / Follow-up,"Harmonized ELSA H, UKDS 5050",Covariates,drink,Alcohol use,r9drink,Retain the wave-specific nonnegative code.
+ELSA,9,2018,Start / Follow-up,"Harmonized ELSA H, UKDS 5050",Covariates,pa,Physical activity,r9vgactx_e r9mdactx_e,Score 1 if either vigorous or moderate activity has code 1–4. Otherwise score 0 if either has code 5. Leave other cases missing.
+ELSA,9,2018,Start / Follow-up,"Harmonized ELSA H, UKDS 5050",Covariates,bmi_cat,Body mass index category,r8mbmi,"Use measured body mass index from wave 8. Accept 10–80 kg/m². Assign 1 below 25, 2 from 25 to below 30, and 3 from 30 upwards."
+ELSA,9,2018,Start / Follow-up,"Harmonized ELSA H, UKDS 5050",Covariates,ncd,Chronic disease,r9hibpe r9diabe r9cancre r9lunge r9hearte r9stroke r9arthre,Any of the seven diseases coded 1 gives 1. Otherwise at least four zeros give 0. Leave other cases missing.
+ELSA,9,2018,Start / Follow-up,"Harmonized ELSA H, UKDS 5050",Covariates,lonely,Loneliness,r9lonely,1 becomes 0 and values above 1 become 1. Exclude values below 1.
+ELSA,10,2021,Follow-up,"Harmonized ELSA H, UKDS 5050",Frailty index,FI01,Self-rated health,r10shlt,"Codes 1, 2, 3, 4, 5 score 0, 0.25, 0.50, 0.75, 1 respectively."
+ELSA,10,2021,Follow-up,"Harmonized ELSA H, UKDS 5050",Frailty index,FI02,Difficulty dressing,r10dressa,0 scores 0 and 1 scores 1.
+ELSA,10,2021,Follow-up,"Harmonized ELSA H, UKDS 5050",Frailty index,FI03,Difficulty bathing,r10batha,0 scores 0 and 1 scores 1.
+ELSA,10,2021,Follow-up,"Harmonized ELSA H, UKDS 5050",Frailty index,FI04,Difficulty eating,r10eata,0 scores 0 and 1 scores 1.
+ELSA,10,2021,Follow-up,"Harmonized ELSA H, UKDS 5050",Frailty index,FI05,Difficulty getting into or out of bed,r10beda,0 scores 0 and 1 scores 1.
+ELSA,10,2021,Follow-up,"Harmonized ELSA H, UKDS 5050",Frailty index,FI06,Difficulty using the toilet,r10toilta,0 scores 0 and 1 scores 1.
+ELSA,10,2021,Follow-up,"Harmonized ELSA H, UKDS 5050",Frailty index,FI07,Difficulty managing money,r10moneya,0 scores 0 and 1 scores 1.
+ELSA,10,2021,Follow-up,"Harmonized ELSA H, UKDS 5050",Frailty index,FI08,Difficulty taking medicines,r10medsa,0 scores 0 and 1 scores 1.
+ELSA,10,2021,Follow-up,"Harmonized ELSA H, UKDS 5050",Frailty index,FI09,Difficulty shopping,r10shopa,0 scores 0 and 1 scores 1.
+ELSA,10,2021,Follow-up,"Harmonized ELSA H, UKDS 5050",Frailty index,FI10,Difficulty preparing a meal,r10mealsa,0 scores 0 and 1 scores 1.
+ELSA,10,2021,Follow-up,"Harmonized ELSA H, UKDS 5050",Frailty index,FI11,Difficulty walking,r10walk100a,0 scores 0 and 1 scores 1.
+ELSA,10,2021,Follow-up,"Harmonized ELSA H, UKDS 5050",Frailty index,FI12,Difficulty rising from a chair,r10chaira,0 scores 0 and 1 scores 1.
+ELSA,10,2021,Follow-up,"Harmonized ELSA H, UKDS 5050",Frailty index,FI13,Difficulty climbing several flights of stairs,r10climsa,0 scores 0 and 1 scores 1.
+ELSA,10,2021,Follow-up,"Harmonized ELSA H, UKDS 5050",Frailty index,FI14,Difficulty stooping or kneeling,r10stoopa,0 scores 0 and 1 scores 1.
+ELSA,10,2021,Follow-up,"Harmonized ELSA H, UKDS 5050",Frailty index,FI15,Difficulty lifting or carrying,r10lifta,0 scores 0 and 1 scores 1.
+ELSA,10,2021,Follow-up,"Harmonized ELSA H, UKDS 5050",Frailty index,FI16,Difficulty picking up a coin,r10dimea,0 scores 0 and 1 scores 1.
+ELSA,10,2021,Follow-up,"Harmonized ELSA H, UKDS 5050",Frailty index,FI17,Difficulty raising arms,r10armsa,0 scores 0 and 1 scores 1.
+ELSA,10,2021,Follow-up,"Harmonized ELSA H, UKDS 5050",Frailty index,FI18,Hypertension,r10hibpe,0 scores 0 and 1 scores 1.
+ELSA,10,2021,Follow-up,"Harmonized ELSA H, UKDS 5050",Frailty index,FI19,Diabetes,r10diabe,0 scores 0 and 1 scores 1.
+ELSA,10,2021,Follow-up,"Harmonized ELSA H, UKDS 5050",Frailty index,FI20,Cancer,r10cancre,0 scores 0 and 1 scores 1.
+ELSA,10,2021,Follow-up,"Harmonized ELSA H, UKDS 5050",Frailty index,FI21,Lung disease,r10lunge,0 scores 0 and 1 scores 1.
+ELSA,10,2021,Follow-up,"Harmonized ELSA H, UKDS 5050",Frailty index,FI22,Heart disease,r10hearte,0 scores 0 and 1 scores 1.
+ELSA,10,2021,Follow-up,"Harmonized ELSA H, UKDS 5050",Frailty index,FI23,Stroke,r10stroke,0 scores 0 and 1 scores 1.
+ELSA,10,2021,Follow-up,"Harmonized ELSA H, UKDS 5050",Frailty index,FI24,Arthritis,r10arthre,0 scores 0 and 1 scores 1.
+ELSA,10,2021,Follow-up,"Harmonized ELSA H, UKDS 5050",Frailty index,FI25,Depressed mood,r10depres,0 scores 0 and 1 scores 1.
+ELSA,10,2021,Follow-up,"Harmonized ELSA H, UKDS 5050",Frailty index,FI26,Everything felt like an effort,r10effort,0 scores 0 and 1 scores 1.
+ELSA,10,2021,Follow-up,"Harmonized ELSA H, UKDS 5050",Frailty index,FI27,Restless sleep,r10sleepr,0 scores 0 and 1 scores 1.
+ELSA,10,2021,Follow-up,"Harmonized ELSA H, UKDS 5050",Frailty index,FI28,Unhappiness,r10whappy,Reverse the positive item. 0 scores 1 and 1 scores 0.
+ELSA,10,2021,Follow-up,"Harmonized ELSA H, UKDS 5050",Frailty index,FI29,Lack of enjoyment,r10enlife,Reverse the positive item. 0 scores 1 and 1 scores 0.
+ELSA,10,2021,Follow-up,"Harmonized ELSA H, UKDS 5050",Cognition,C1,Immediate recall,r10imrc,"Use the score from 0 to 10 inclusive. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 2.4252594328109143, 3.549532099096598, 4.116124503014559."
+ELSA,10,2021,Follow-up,"Harmonized ELSA H, UKDS 5050",Cognition,C2,Delayed recall,r10dlrc,"Use the score from 0 to 10 inclusive. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 0.5395934856940654, 1.8967777717160508, 2.4794003696881077."
+ELSA,10,2021,Follow-up,"Harmonized ELSA H, UKDS 5050",Cognition,C3,Date orientation,r10mo r10dy r10yr r10dw,"Sum correct responses for month, day of month, year and weekday. Require all parts. Each scores 0 or 1. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 2.7891602983005788, 3.0889925424283935, 3.24222828398595."
+ELSA,10,2021,Follow-up,"Harmonized ELSA H, UKDS 5050",State inputs,norms,Education for cognitive norms,raeducl,"Use groups 1, 2 and 3 as recorded."
+ELSA,10,2021,Follow-up,"Harmonized ELSA H, UKDS 5050",State inputs,interview,Interview in this wave,inw10,Require 1 for a living state.
+ELSA,10,2021,Follow-up,"Harmonized ELSA H, UKDS 5050",Diagnostic exclusion,diagnosis,Dementia or Parkinson’s disease,r10alzdeme r10parkine,Require 0 for every listed field. A positive or missing value leaves the state unassigned.
+ELSA,10,2021,Follow-up,Derived from the listed state inputs,State inputs,state,Living state,—,"Of 29 available deficits, require at least 24. Divide the sum by the valid count. Round to 12 decimal places. Frailty requires an index of at least 0.25. Require an education group and all three tests. Cognitive impairment requires at least two scores strictly below their cohort, wave and group means minus 1.5 standard deviations. State equals the frailty indicator plus twice the cognitive impairment indicator."
+ELSA,10,2021,Follow-up,"Harmonized ELSA H, UKDS 5050",Mortality,status,Interview status,r10iwstat,No death linkage. Code 9 is unknown. Do not infer death from non-interview.
+ELSA,10,2021,Follow-up,"Harmonized ELSA H, UKDS 5050",Mortality,year,Year of death,—,No linked death year.
+MHAS,3,2012,History,Harmonized MHAS D,Frailty index,FI01,Self-rated health,r3shlt,"Codes 1, 2, 3, 4, 5 score 0, 0.25, 0.50, 0.75, 1 respectively."
+MHAS,3,2012,History,Harmonized MHAS D,Frailty index,FI02,Difficulty dressing,r3dressa,0 scores 0 and 1 scores 1.
+MHAS,3,2012,History,Harmonized MHAS D,Frailty index,FI03,Difficulty bathing,r3batha,0 scores 0 and 1 scores 1.
+MHAS,3,2012,History,Harmonized MHAS D,Frailty index,FI04,Difficulty eating,r3eata,0 scores 0 and 1 scores 1.
+MHAS,3,2012,History,Harmonized MHAS D,Frailty index,FI05,Difficulty getting into or out of bed,r3beda,0 scores 0 and 1 scores 1.
+MHAS,3,2012,History,Harmonized MHAS D,Frailty index,FI06,Difficulty using the toilet,r3toilta,0 scores 0 and 1 scores 1.
+MHAS,3,2012,History,Harmonized MHAS D,Frailty index,FI07,Difficulty managing money,r3moneya,0 scores 0 and 1 scores 1.
+MHAS,3,2012,History,Harmonized MHAS D,Frailty index,FI08,Difficulty taking medicines,r3medsa,0 scores 0 and 1 scores 1.
+MHAS,3,2012,History,Harmonized MHAS D,Frailty index,FI09,Difficulty shopping,r3shopa,0 scores 0 and 1 scores 1.
+MHAS,3,2012,History,Harmonized MHAS D,Frailty index,FI10,Difficulty preparing a meal,r3mealsa,0 scores 0 and 1 scores 1.
+MHAS,3,2012,History,Harmonized MHAS D,Frailty index,FI11,Difficulty walking,r3walk1a,0 scores 0 and 1 scores 1.
+MHAS,3,2012,History,Harmonized MHAS D,Frailty index,FI12,Difficulty rising from a chair,r3chaira,0 scores 0 and 1 scores 1.
+MHAS,3,2012,History,Harmonized MHAS D,Frailty index,FI13,Difficulty climbing several flights of stairs,r3climsa,0 scores 0 and 1 scores 1.
+MHAS,3,2012,History,Harmonized MHAS D,Frailty index,FI14,Difficulty stooping or kneeling,r3stoopa,0 scores 0 and 1 scores 1.
+MHAS,3,2012,History,Harmonized MHAS D,Frailty index,FI15,Difficulty lifting or carrying,r3lifta,0 scores 0 and 1 scores 1.
+MHAS,3,2012,History,Harmonized MHAS D,Frailty index,FI16,Difficulty picking up a coin,r3dimea,0 scores 0 and 1 scores 1.
+MHAS,3,2012,History,Harmonized MHAS D,Frailty index,FI17,Difficulty raising arms,r3armsa,0 scores 0 and 1 scores 1.
+MHAS,3,2012,History,Harmonized MHAS D,Frailty index,FI18,Hypertension,r3hibpe,0 scores 0 and 1 scores 1.
+MHAS,3,2012,History,Harmonized MHAS D,Frailty index,FI19,Diabetes,r3diabe,0 scores 0 and 1 scores 1.
+MHAS,3,2012,History,Harmonized MHAS D,Frailty index,FI20,Cancer,r3cancre,0 scores 0 and 1 scores 1.
+MHAS,3,2012,History,Harmonized MHAS D,Frailty index,FI21,Respiratory illness,r3respe,0 scores 0 and 1 scores 1.
+MHAS,3,2012,History,Harmonized MHAS D,Frailty index,FI22,Heart attack,r3hrtatte,0 scores 0 and 1 scores 1.
+MHAS,3,2012,History,Harmonized MHAS D,Frailty index,FI23,Stroke,r3stroke,0 scores 0 and 1 scores 1.
+MHAS,3,2012,History,Harmonized MHAS D,Frailty index,FI24,Arthritis,r3arthre,0 scores 0 and 1 scores 1.
+MHAS,3,2012,History,Harmonized MHAS D,Frailty index,FI25,Depressed mood,r3depres,0 scores 0 and 1 scores 1.
+MHAS,3,2012,History,Harmonized MHAS D,Frailty index,FI26,Everything felt like an effort,r3effort,0 scores 0 and 1 scores 1.
+MHAS,3,2012,History,Harmonized MHAS D,Frailty index,FI27,Restless sleep,r3sleepr,0 scores 0 and 1 scores 1.
+MHAS,3,2012,History,Harmonized MHAS D,Frailty index,FI28,Unhappiness,r3whappy,Reverse the positive item. 0 scores 1 and 1 scores 0.
+MHAS,3,2012,History,Harmonized MHAS D,Frailty index,FI29,Lack of enjoyment,r3enlife,Reverse the positive item. 0 scores 1 and 1 scores 0.
+MHAS,3,2012,History,Harmonized MHAS D,Cognition,C1,Immediate recall,r3imrc8,"Use the score from 0 to 8 inclusive. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 1.6737871657105052, 2.818328645677424, 2.9568098070461732."
+MHAS,3,2012,History,Harmonized MHAS D,Cognition,C2,Delayed recall,r3dlrc8,"Use the score from 0 to 8 inclusive. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 1.1962229690992183, 2.6053430513965488, 2.838169942111868."
+MHAS,3,2012,History,Harmonized MHAS D,Cognition,C3,Date orientation,r3mo r3dy r3yr,"Sum correct responses for month, day of month and year. Require all parts. Each scores 0 or 1. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 1.1426939183315423, 1.9900926876760838, 2.250266427158806."
+MHAS,3,2012,History,Harmonized MHAS D,State inputs,norms,Education for cognitive norms,raeducl,"Use groups 1, 2 and 3 as recorded."
+MHAS,3,2012,History,Harmonized MHAS D,State inputs,interview,Interview in this wave,inw3,Require 1 for a living state.
+MHAS,3,2012,History,Harmonized MHAS D,Diagnostic exclusion,diagnosis,No diagnostic exclusion,—,No diagnosis field enters this classification.
+MHAS,3,2012,History,Derived from the listed state inputs,State inputs,state,Living state,—,"Of 29 available deficits, require at least 24. Divide the sum by the valid count. Round to 12 decimal places. Frailty requires an index of at least 0.25. Require an education group and all three tests. Cognitive impairment requires at least two scores strictly below their cohort, wave and group means minus 1.5 standard deviations. State equals the frailty indicator plus twice the cognitive impairment indicator."
+MHAS,3,2012,History,Harmonized MHAS D,Engagement,soc,Social participation,r3socwk,Any weekly social activity. Keep 1 for yes and 0 for no.
+MHAS,3,2012,History,"MHAS questionnaire, section D",Engagement,dig,Digital or remote contact,d34i1_12,Contact with relatives or friends by phone or internet. Map 1 to 1 and 2 to 0.
+MHAS,4,2015,Baseline start / History,Harmonized MHAS D,Frailty index,FI01,Self-rated health,r4shlt,"Codes 1, 2, 3, 4, 5 score 0, 0.25, 0.50, 0.75, 1 respectively."
+MHAS,4,2015,Baseline start / History,Harmonized MHAS D,Frailty index,FI02,Difficulty dressing,r4dressa,0 scores 0 and 1 scores 1.
+MHAS,4,2015,Baseline start / History,Harmonized MHAS D,Frailty index,FI03,Difficulty bathing,r4batha,0 scores 0 and 1 scores 1.
+MHAS,4,2015,Baseline start / History,Harmonized MHAS D,Frailty index,FI04,Difficulty eating,r4eata,0 scores 0 and 1 scores 1.
+MHAS,4,2015,Baseline start / History,Harmonized MHAS D,Frailty index,FI05,Difficulty getting into or out of bed,r4beda,0 scores 0 and 1 scores 1.
+MHAS,4,2015,Baseline start / History,Harmonized MHAS D,Frailty index,FI06,Difficulty using the toilet,r4toilta,0 scores 0 and 1 scores 1.
+MHAS,4,2015,Baseline start / History,Harmonized MHAS D,Frailty index,FI07,Difficulty managing money,r4moneya,0 scores 0 and 1 scores 1.
+MHAS,4,2015,Baseline start / History,Harmonized MHAS D,Frailty index,FI08,Difficulty taking medicines,r4medsa,0 scores 0 and 1 scores 1.
+MHAS,4,2015,Baseline start / History,Harmonized MHAS D,Frailty index,FI09,Difficulty shopping,r4shopa,0 scores 0 and 1 scores 1.
+MHAS,4,2015,Baseline start / History,Harmonized MHAS D,Frailty index,FI10,Difficulty preparing a meal,r4mealsa,0 scores 0 and 1 scores 1.
+MHAS,4,2015,Baseline start / History,Harmonized MHAS D,Frailty index,FI11,Difficulty walking,r4walk1a,0 scores 0 and 1 scores 1.
+MHAS,4,2015,Baseline start / History,Harmonized MHAS D,Frailty index,FI12,Difficulty rising from a chair,r4chaira,0 scores 0 and 1 scores 1.
+MHAS,4,2015,Baseline start / History,Harmonized MHAS D,Frailty index,FI13,Difficulty climbing several flights of stairs,r4climsa,0 scores 0 and 1 scores 1.
+MHAS,4,2015,Baseline start / History,Harmonized MHAS D,Frailty index,FI14,Difficulty stooping or kneeling,r4stoopa,0 scores 0 and 1 scores 1.
+MHAS,4,2015,Baseline start / History,Harmonized MHAS D,Frailty index,FI15,Difficulty lifting or carrying,r4lifta,0 scores 0 and 1 scores 1.
+MHAS,4,2015,Baseline start / History,Harmonized MHAS D,Frailty index,FI16,Difficulty picking up a coin,r4dimea,0 scores 0 and 1 scores 1.
+MHAS,4,2015,Baseline start / History,Harmonized MHAS D,Frailty index,FI17,Difficulty raising arms,r4armsa,0 scores 0 and 1 scores 1.
+MHAS,4,2015,Baseline start / History,Harmonized MHAS D,Frailty index,FI18,Hypertension,r4hibpe,0 scores 0 and 1 scores 1.
+MHAS,4,2015,Baseline start / History,Harmonized MHAS D,Frailty index,FI19,Diabetes,r4diabe,0 scores 0 and 1 scores 1.
+MHAS,4,2015,Baseline start / History,Harmonized MHAS D,Frailty index,FI20,Cancer,r4cancre,0 scores 0 and 1 scores 1.
+MHAS,4,2015,Baseline start / History,Harmonized MHAS D,Frailty index,FI21,Respiratory illness,r4respe,0 scores 0 and 1 scores 1.
+MHAS,4,2015,Baseline start / History,Harmonized MHAS D,Frailty index,FI22,Heart attack,r4hrtatte,0 scores 0 and 1 scores 1.
+MHAS,4,2015,Baseline start / History,Harmonized MHAS D,Frailty index,FI23,Stroke,r4stroke,0 scores 0 and 1 scores 1.
+MHAS,4,2015,Baseline start / History,Harmonized MHAS D,Frailty index,FI24,Arthritis,r4arthre,0 scores 0 and 1 scores 1.
+MHAS,4,2015,Baseline start / History,Harmonized MHAS D,Frailty index,FI25,Depressed mood,r4depres,0 scores 0 and 1 scores 1.
+MHAS,4,2015,Baseline start / History,Harmonized MHAS D,Frailty index,FI26,Everything felt like an effort,r4effort,0 scores 0 and 1 scores 1.
+MHAS,4,2015,Baseline start / History,Harmonized MHAS D,Frailty index,FI27,Restless sleep,r4sleepr,0 scores 0 and 1 scores 1.
+MHAS,4,2015,Baseline start / History,Harmonized MHAS D,Frailty index,FI28,Unhappiness,r4whappy,Reverse the positive item. 0 scores 1 and 1 scores 0.
+MHAS,4,2015,Baseline start / History,Harmonized MHAS D,Frailty index,FI29,Lack of enjoyment,r4enlife,Reverse the positive item. 0 scores 1 and 1 scores 0.
+MHAS,4,2015,Baseline start / History,Harmonized MHAS D,Cognition,C1,Immediate recall,r4imrc8,"Use the score from 0 to 8 inclusive. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 1.6793168713630862, 2.7054812604053704, 3.0183011758888156."
+MHAS,4,2015,Baseline start / History,Harmonized MHAS D,Cognition,C2,Delayed recall,r4dlrc8,"Use the score from 0 to 8 inclusive. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 0.7780006840233415, 2.457081791125344, 2.7520569866889035."
+MHAS,4,2015,Baseline start / History,Harmonized MHAS D,Cognition,C3,Date orientation,r4mo r4dy r4yr,"Sum correct responses for month, day of month and year. Require all parts. Each scores 0 or 1. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 1.0404969087268767, 1.9528890364051166, 2.0486759741395564."
+MHAS,4,2015,Baseline start / History,Harmonized MHAS D,State inputs,norms,Education for cognitive norms,raeducl,"Use groups 1, 2 and 3 as recorded."
+MHAS,4,2015,Baseline start / History,Harmonized MHAS D,State inputs,interview,Interview in this wave,inw4,Require 1 for a living state.
+MHAS,4,2015,Baseline start / History,Harmonized MHAS D,Diagnostic exclusion,diagnosis,No diagnostic exclusion,—,No diagnosis field enters this classification.
+MHAS,4,2015,Baseline start / History,Derived from the listed state inputs,State inputs,state,Living state,—,"Of 29 available deficits, require at least 24. Divide the sum by the valid count. Round to 12 decimal places. Frailty requires an index of at least 0.25. Require an education group and all three tests. Cognitive impairment requires at least two scores strictly below their cohort, wave and group means minus 1.5 standard deviations. State equals the frailty indicator plus twice the cognitive impairment indicator."
+MHAS,4,2015,Baseline start / History,Harmonized MHAS D,Mortality,status,Interview status,r4iwstat,"At follow-up, codes 5 or 6 indicate death and override any living state."
+MHAS,4,2015,Baseline start / History,Harmonized MHAS D,Mortality,year,Year of death,radyear,"If no living state is available and the year of death is at or before the nominal interval end year, assign death."
+MHAS,4,2015,Baseline start / History,Harmonized MHAS D,Engagement,soc,Social participation,r4socwk,Any weekly social activity. Keep 1 for yes and 0 for no.
+MHAS,4,2015,Baseline start / History,"MHAS questionnaire, section D",Engagement,dig,Digital or remote contact,d34i1_15,"Contact with relatives or friends by phone, computer or internet. Map 1 to 1 and 2 to 0."
+MHAS,4,2015,Baseline start / History,Harmonized MHAS D,Covariates,age,Age in years,r4agey,Use recorded start age.
+MHAS,4,2015,Baseline start / History,Harmonized MHAS D,Covariates,sex,Sex,ragender,Subtract 1. Codes 1 and 2 become 0 and 1.
+MHAS,4,2015,Baseline start / History,Harmonized MHAS D,Covariates,edu,Educational attainment,raeducl,"Retain only codes 1, 2 and 3."
+MHAS,4,2015,Baseline start / History,Harmonized MHAS D,Covariates,marital,Married or partnered,r4mstat,"1, 2 or 3 becomes 1. 4, 5, 7 or 8 becomes 0."
+MHAS,4,2015,Baseline start / History,Harmonized MHAS D,Covariates,income_q,Household income quartile,h4itot,"Remove negative values. Use quartiles 1–4 of nonmissing income across the matched cohort at this wave before age, country and state restrictions. Include boundary ties in the lower quartile."
+MHAS,4,2015,Baseline start / History,Harmonized MHAS D,Covariates,emp,Employment,r4lbrf_m,"Code 1 for nonworking (2, 4, 5), 2 for working (1) and 3 for retired (3)."
+MHAS,4,2015,Baseline start / History,Harmonized MHAS D,Covariates,smoke,Smoking,r4smokev r4smoken,"In order, assign 3 for current = 1, 2 for ever = 1 and current = 0, then 1 for ever = 0."
+MHAS,4,2015,Baseline start / History,Harmonized MHAS D,Covariates,drink,Alcohol use,r4drink,Retain the wave-specific nonnegative code.
+MHAS,4,2015,Baseline start / History,Harmonized MHAS D,Covariates,pa,Vigorous activity,r4vigact,Retain the recorded indicator.
+MHAS,4,2015,Baseline start / History,Harmonized MHAS D,Covariates,bmi_cat,Body mass index category,r4bmi,"Accept 10–80 kg/m². Assign 1 below 25, 2 from 25 to below 30, and 3 from 30 upwards."
+MHAS,4,2015,Baseline start / History,Harmonized MHAS D,Covariates,ncd,Chronic disease,r4hibpe r4diabe r4cancre r4respe r4hrtatte r4stroke r4arthre,Any of the seven diseases coded 1 gives 1. Otherwise at least four zeros give 0. Leave other cases missing.
+MHAS,4,2015,Baseline start / History,Harmonized MHAS D,Covariates,lonely,Loneliness,r4flone,Retain the recorded indicator.
+MHAS,5,2018,Start / Follow-up,Harmonized MHAS D,Frailty index,FI01,Self-rated health,r5shlt,"Codes 1, 2, 3, 4, 5 score 0, 0.25, 0.50, 0.75, 1 respectively."
+MHAS,5,2018,Start / Follow-up,Harmonized MHAS D,Frailty index,FI02,Difficulty dressing,r5dressa,0 scores 0 and 1 scores 1.
+MHAS,5,2018,Start / Follow-up,Harmonized MHAS D,Frailty index,FI03,Difficulty bathing,r5batha,0 scores 0 and 1 scores 1.
+MHAS,5,2018,Start / Follow-up,Harmonized MHAS D,Frailty index,FI04,Difficulty eating,r5eata,0 scores 0 and 1 scores 1.
+MHAS,5,2018,Start / Follow-up,Harmonized MHAS D,Frailty index,FI05,Difficulty getting into or out of bed,r5beda,0 scores 0 and 1 scores 1.
+MHAS,5,2018,Start / Follow-up,Harmonized MHAS D,Frailty index,FI06,Difficulty using the toilet,r5toilta,0 scores 0 and 1 scores 1.
+MHAS,5,2018,Start / Follow-up,Harmonized MHAS D,Frailty index,FI07,Difficulty managing money,r5moneya,0 scores 0 and 1 scores 1.
+MHAS,5,2018,Start / Follow-up,Harmonized MHAS D,Frailty index,FI08,Difficulty taking medicines,r5medsa,0 scores 0 and 1 scores 1.
+MHAS,5,2018,Start / Follow-up,Harmonized MHAS D,Frailty index,FI09,Difficulty shopping,r5shopa,0 scores 0 and 1 scores 1.
+MHAS,5,2018,Start / Follow-up,Harmonized MHAS D,Frailty index,FI10,Difficulty preparing a meal,r5mealsa,0 scores 0 and 1 scores 1.
+MHAS,5,2018,Start / Follow-up,Harmonized MHAS D,Frailty index,FI11,Difficulty walking,r5walk1a,0 scores 0 and 1 scores 1.
+MHAS,5,2018,Start / Follow-up,Harmonized MHAS D,Frailty index,FI12,Difficulty rising from a chair,r5chaira,0 scores 0 and 1 scores 1.
+MHAS,5,2018,Start / Follow-up,Harmonized MHAS D,Frailty index,FI13,Difficulty climbing several flights of stairs,r5climsa,0 scores 0 and 1 scores 1.
+MHAS,5,2018,Start / Follow-up,Harmonized MHAS D,Frailty index,FI14,Difficulty stooping or kneeling,r5stoopa,0 scores 0 and 1 scores 1.
+MHAS,5,2018,Start / Follow-up,Harmonized MHAS D,Frailty index,FI15,Difficulty lifting or carrying,r5lifta,0 scores 0 and 1 scores 1.
+MHAS,5,2018,Start / Follow-up,Harmonized MHAS D,Frailty index,FI16,Difficulty picking up a coin,r5dimea,0 scores 0 and 1 scores 1.
+MHAS,5,2018,Start / Follow-up,Harmonized MHAS D,Frailty index,FI17,Difficulty raising arms,r5armsa,0 scores 0 and 1 scores 1.
+MHAS,5,2018,Start / Follow-up,Harmonized MHAS D,Frailty index,FI18,Hypertension,r5hibpe,0 scores 0 and 1 scores 1.
+MHAS,5,2018,Start / Follow-up,Harmonized MHAS D,Frailty index,FI19,Diabetes,r5diabe,0 scores 0 and 1 scores 1.
+MHAS,5,2018,Start / Follow-up,Harmonized MHAS D,Frailty index,FI20,Cancer,r5cancre,0 scores 0 and 1 scores 1.
+MHAS,5,2018,Start / Follow-up,Harmonized MHAS D,Frailty index,FI21,Respiratory illness,r5respe,0 scores 0 and 1 scores 1.
+MHAS,5,2018,Start / Follow-up,Harmonized MHAS D,Frailty index,FI22,Heart attack,r5hrtatte,0 scores 0 and 1 scores 1.
+MHAS,5,2018,Start / Follow-up,Harmonized MHAS D,Frailty index,FI23,Stroke,r5stroke,0 scores 0 and 1 scores 1.
+MHAS,5,2018,Start / Follow-up,Harmonized MHAS D,Frailty index,FI24,Arthritis,r5arthre,0 scores 0 and 1 scores 1.
+MHAS,5,2018,Start / Follow-up,Harmonized MHAS D,Frailty index,FI25,Depressed mood,r5depres,0 scores 0 and 1 scores 1.
+MHAS,5,2018,Start / Follow-up,Harmonized MHAS D,Frailty index,FI26,Everything felt like an effort,r5effort,0 scores 0 and 1 scores 1.
+MHAS,5,2018,Start / Follow-up,Harmonized MHAS D,Frailty index,FI27,Restless sleep,r5sleepr,0 scores 0 and 1 scores 1.
+MHAS,5,2018,Start / Follow-up,Harmonized MHAS D,Frailty index,FI28,Unhappiness,r5whappy,Reverse the positive item. 0 scores 1 and 1 scores 0.
+MHAS,5,2018,Start / Follow-up,Harmonized MHAS D,Frailty index,FI29,Lack of enjoyment,r5enlife,Reverse the positive item. 0 scores 1 and 1 scores 0.
+MHAS,5,2018,Start / Follow-up,Harmonized MHAS D,Cognition,C1,Immediate recall,r5imrc8,"Use the score from 0 to 8 inclusive. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 1.811853167712675, 2.746403516169119, 2.954584265277682."
+MHAS,5,2018,Start / Follow-up,Harmonized MHAS D,Cognition,C2,Delayed recall,r5dlrc8,"Use the score from 0 to 8 inclusive. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 1.1860129941989168, 2.3176621084134497, 2.739817492774389."
+MHAS,5,2018,Start / Follow-up,Harmonized MHAS D,Cognition,C3,Date orientation,r5mo r5dy r5yr,"Sum correct responses for month, day of month and year. Require all parts. Each scores 0 or 1. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 1.527258453119553, 2.1105529526993387, 2.324419889482977."
+MHAS,5,2018,Start / Follow-up,Harmonized MHAS D,State inputs,norms,Education for cognitive norms,raeducl,"Use groups 1, 2 and 3 as recorded."
+MHAS,5,2018,Start / Follow-up,Harmonized MHAS D,State inputs,interview,Interview in this wave,inw5,Require 1 for a living state.
+MHAS,5,2018,Start / Follow-up,Harmonized MHAS D,Diagnostic exclusion,diagnosis,No diagnostic exclusion,—,No diagnosis field enters this classification.
+MHAS,5,2018,Start / Follow-up,Derived from the listed state inputs,State inputs,state,Living state,—,"Of 29 available deficits, require at least 24. Divide the sum by the valid count. Round to 12 decimal places. Frailty requires an index of at least 0.25. Require an education group and all three tests. Cognitive impairment requires at least two scores strictly below their cohort, wave and group means minus 1.5 standard deviations. State equals the frailty indicator plus twice the cognitive impairment indicator."
+MHAS,5,2018,Start / Follow-up,Harmonized MHAS D,Mortality,status,Interview status,r5iwstat,"At follow-up, codes 5 or 6 indicate death and override any living state."
+MHAS,5,2018,Start / Follow-up,Harmonized MHAS D,Mortality,year,Year of death,radyear,"If no living state is available and the year of death is at or before the nominal interval end year, assign death."
+MHAS,5,2018,Start / Follow-up,Harmonized MHAS D,Engagement,soc,Social participation,r5socwk,Any weekly social activity. Keep 1 for yes and 0 for no.
+MHAS,5,2018,Start / Follow-up,"MHAS questionnaire, section D",Engagement,dig,Digital or remote contact,d34i1_18,"Contact with relatives or friends by phone, computer or internet. Map 1 to 1 and 2 to 0."
+MHAS,5,2018,Start / Follow-up,Harmonized MHAS D,Covariates,age,Age in years,r5agey r4agey,"Use recorded start age. If missing, use baseline age plus 3 years."
+MHAS,5,2018,Start / Follow-up,Harmonized MHAS D,Covariates,sex,Sex,ragender,Subtract 1. Codes 1 and 2 become 0 and 1.
+MHAS,5,2018,Start / Follow-up,Harmonized MHAS D,Covariates,edu,Educational attainment,raeducl,"Retain only codes 1, 2 and 3."
+MHAS,5,2018,Start / Follow-up,Harmonized MHAS D,Covariates,marital,Married or partnered,r5mstat,"1, 2 or 3 becomes 1. 4, 5, 7 or 8 becomes 0."
+MHAS,5,2018,Start / Follow-up,Harmonized MHAS D,Covariates,income_q,Household income quartile,h5itot,"Remove negative values. Use quartiles 1–4 of nonmissing income across the matched cohort at this wave before age, country and state restrictions. Include boundary ties in the lower quartile."
+MHAS,5,2018,Start / Follow-up,Harmonized MHAS D,Covariates,emp,Employment,r5lbrf_m,"Code 1 for nonworking (2, 4, 5), 2 for working (1) and 3 for retired (3)."
+MHAS,5,2018,Start / Follow-up,Harmonized MHAS D,Covariates,smoke,Smoking,r5smokev r5smoken,"In order, assign 3 for current = 1, 2 for ever = 1 and current = 0, then 1 for ever = 0."
+MHAS,5,2018,Start / Follow-up,Harmonized MHAS D,Covariates,drink,Alcohol use,r5drink,Retain the wave-specific nonnegative code.
+MHAS,5,2018,Start / Follow-up,Harmonized MHAS D,Covariates,pa,Vigorous activity,r5vigact,Retain the recorded indicator.
+MHAS,5,2018,Start / Follow-up,Harmonized MHAS D,Covariates,bmi_cat,Body mass index category,r5bmi,"Accept 10–80 kg/m². Assign 1 below 25, 2 from 25 to below 30, and 3 from 30 upwards."
+MHAS,5,2018,Start / Follow-up,Harmonized MHAS D,Covariates,ncd,Chronic disease,r5hibpe r5diabe r5cancre r5respe r5hrtatte r5stroke r5arthre,Any of the seven diseases coded 1 gives 1. Otherwise at least four zeros give 0. Leave other cases missing.
+MHAS,5,2018,Start / Follow-up,Harmonized MHAS D,Covariates,lonely,Loneliness,r5flone,Retain the recorded indicator.
+MHAS,6,2021,Follow-up,Harmonized MHAS D,Frailty index,FI01,Self-rated health,r6shlt,"Codes 1, 2, 3, 4, 5 score 0, 0.25, 0.50, 0.75, 1 respectively."
+MHAS,6,2021,Follow-up,Harmonized MHAS D,Frailty index,FI02,Difficulty dressing,r6dressa,0 scores 0 and 1 scores 1.
+MHAS,6,2021,Follow-up,Harmonized MHAS D,Frailty index,FI03,Difficulty bathing,r6batha,0 scores 0 and 1 scores 1.
+MHAS,6,2021,Follow-up,Harmonized MHAS D,Frailty index,FI04,Difficulty eating,r6eata,0 scores 0 and 1 scores 1.
+MHAS,6,2021,Follow-up,Harmonized MHAS D,Frailty index,FI05,Difficulty getting into or out of bed,r6beda,0 scores 0 and 1 scores 1.
+MHAS,6,2021,Follow-up,Harmonized MHAS D,Frailty index,FI06,Difficulty using the toilet,r6toilta,0 scores 0 and 1 scores 1.
+MHAS,6,2021,Follow-up,Harmonized MHAS D,Frailty index,FI07,Difficulty managing money,r6moneya,0 scores 0 and 1 scores 1.
+MHAS,6,2021,Follow-up,Harmonized MHAS D,Frailty index,FI08,Difficulty taking medicines,r6medsa,0 scores 0 and 1 scores 1.
+MHAS,6,2021,Follow-up,Harmonized MHAS D,Frailty index,FI09,Difficulty shopping,r6shopa,0 scores 0 and 1 scores 1.
+MHAS,6,2021,Follow-up,Harmonized MHAS D,Frailty index,FI10,Difficulty preparing a meal,r6mealsa,0 scores 0 and 1 scores 1.
+MHAS,6,2021,Follow-up,Harmonized MHAS D,Frailty index,FI11,Difficulty walking,r6walk1a,0 scores 0 and 1 scores 1.
+MHAS,6,2021,Follow-up,Harmonized MHAS D,Frailty index,FI12,Difficulty rising from a chair,r6chaira,0 scores 0 and 1 scores 1.
+MHAS,6,2021,Follow-up,Harmonized MHAS D,Frailty index,FI13,Difficulty climbing several flights of stairs,r6climsa,0 scores 0 and 1 scores 1.
+MHAS,6,2021,Follow-up,Harmonized MHAS D,Frailty index,FI14,Difficulty stooping or kneeling,r6stoopa,0 scores 0 and 1 scores 1.
+MHAS,6,2021,Follow-up,Harmonized MHAS D,Frailty index,FI15,Difficulty lifting or carrying,r6lifta,0 scores 0 and 1 scores 1.
+MHAS,6,2021,Follow-up,Harmonized MHAS D,Frailty index,FI16,Difficulty picking up a coin,r6dimea,0 scores 0 and 1 scores 1.
+MHAS,6,2021,Follow-up,Harmonized MHAS D,Frailty index,FI17,Difficulty raising arms,r6armsa,0 scores 0 and 1 scores 1.
+MHAS,6,2021,Follow-up,Harmonized MHAS D,Frailty index,FI18,Hypertension,r6hibpe,0 scores 0 and 1 scores 1.
+MHAS,6,2021,Follow-up,Harmonized MHAS D,Frailty index,FI19,Diabetes,r6diabe,0 scores 0 and 1 scores 1.
+MHAS,6,2021,Follow-up,Harmonized MHAS D,Frailty index,FI20,Cancer,r6cancre,0 scores 0 and 1 scores 1.
+MHAS,6,2021,Follow-up,Harmonized MHAS D,Frailty index,FI21,Respiratory illness,r6respe,0 scores 0 and 1 scores 1.
+MHAS,6,2021,Follow-up,Harmonized MHAS D,Frailty index,FI22,Heart attack,r6hrtatte,0 scores 0 and 1 scores 1.
+MHAS,6,2021,Follow-up,Harmonized MHAS D,Frailty index,FI23,Stroke,r6stroke,0 scores 0 and 1 scores 1.
+MHAS,6,2021,Follow-up,Harmonized MHAS D,Frailty index,FI24,Arthritis,r6arthre,0 scores 0 and 1 scores 1.
+MHAS,6,2021,Follow-up,Harmonized MHAS D,Frailty index,FI25,Depressed mood,r6depres,0 scores 0 and 1 scores 1.
+MHAS,6,2021,Follow-up,Harmonized MHAS D,Frailty index,FI26,Everything felt like an effort,r6effort,0 scores 0 and 1 scores 1.
+MHAS,6,2021,Follow-up,Harmonized MHAS D,Frailty index,FI27,Restless sleep,r6sleepr,0 scores 0 and 1 scores 1.
+MHAS,6,2021,Follow-up,Harmonized MHAS D,Frailty index,FI28,Unhappiness,r6whappy,Reverse the positive item. 0 scores 1 and 1 scores 0.
+MHAS,6,2021,Follow-up,Harmonized MHAS D,Frailty index,FI29,Lack of enjoyment,r6enlife,Reverse the positive item. 0 scores 1 and 1 scores 0.
+MHAS,6,2021,Follow-up,Harmonized MHAS D,Cognition,C1,Immediate recall,r6imrc8,"Use the score from 0 to 8 inclusive. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 1.9804720191790763, 2.8157687904240274, 3.037145892924959."
+MHAS,6,2021,Follow-up,Harmonized MHAS D,Cognition,C2,Delayed recall,r6dlrc8,"Use the score from 0 to 8 inclusive. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 1.8939819566401037, 2.728867752970679, 3.076937669506302."
+MHAS,6,2021,Follow-up,Harmonized MHAS D,Cognition,C3,Date orientation,r6mo r6dy r6yr,"Sum correct responses for month, day of month and year. Require all parts. Each scores 0 or 1. Low if strictly below the cutoff. Cutoffs for education groups 1, 2 and 3 are 1.2605029126457723, 1.9413725686313859, 1.998698230736996."
+MHAS,6,2021,Follow-up,Harmonized MHAS D,State inputs,norms,Education for cognitive norms,raeducl,"Use groups 1, 2 and 3 as recorded."
+MHAS,6,2021,Follow-up,Harmonized MHAS D,State inputs,interview,Interview in this wave,inw6,Require 1 for a living state.
+MHAS,6,2021,Follow-up,Harmonized MHAS D,Diagnostic exclusion,diagnosis,No diagnostic exclusion,—,No diagnosis field enters this classification.
+MHAS,6,2021,Follow-up,Derived from the listed state inputs,State inputs,state,Living state,—,"Of 29 available deficits, require at least 24. Divide the sum by the valid count. Round to 12 decimal places. Frailty requires an index of at least 0.25. Require an education group and all three tests. Cognitive impairment requires at least two scores strictly below their cohort, wave and group means minus 1.5 standard deviations. State equals the frailty indicator plus twice the cognitive impairment indicator."
+MHAS,6,2021,Follow-up,Harmonized MHAS D,Mortality,status,Interview status,r6iwstat,"At follow-up, codes 5 or 6 indicate death and override any living state."
+MHAS,6,2021,Follow-up,Harmonized MHAS D,Mortality,year,Year of death,radyear,"If no living state is available and the year of death is at or before the nominal interval end year, assign death."
