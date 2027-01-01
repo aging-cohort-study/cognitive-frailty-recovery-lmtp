@@ -14,7 +14,7 @@ Run commands from the repository root. Check the release before adding data.
 python -B scripts/check_files.py
 ~~~
 
-The manifest lists every distributed file except itself. Git uses LF line endings for the distributed text files.
+The manifest lists every distributed script and documentation file. Git uses LF line endings for the distributed text files.
 
 ## Study inputs
 

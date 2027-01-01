@@ -458,7 +458,7 @@ figure_two <- function(){
                   paste0("Age ",ge,"75 years"),"Male","Female"),
                 c("21 national models","Baseline interval only","Deaths censored",
                   "Prior history omitted",paste0("Age ",ge,"60 years"),
-                  paste0("Age ",ge,"65 years (full refit)"),"Unassigned interviewed = failure",
+                  paste0("Age ",ge,"65 years (policy refit)"),"Unassigned interviewed = failure",
                   "Negative net income retained","SHARE Wave 8 fixed window","Fold-isolated imputation",
                   "Person-wave consistent imputation"),
                 ifelse(cohorts=="ELSA","Without ELSA (4 linked cohorts)",paste("Without",cohorts)))
@@ -475,7 +475,7 @@ figure_two <- function(){
   for(g in 1:3){
     boxfill(13,yy-8,653,yy+8,strip)
     txt(16,yy,c("Demographic subgroups","Alternative analyses","Leave-one-cohort-out analyses")[g],9.1,ink,TRUE)
-    if(g==2)right(647,yy,paste0("Full refit at age ",ge,"65 years includes ",comma(older$n[1])," intervals"),8.8,muted)
+    if(g==2)right(647,yy,paste0("Policy refit at age ",ge,"65 years includes ",comma(older$n[1])," intervals"),8.8,muted)
     if(g==3)right(647,yy,"Excluding ELSA retains the four mortality-linked cohorts",8.8,muted)
     ys<-yy+16*seq_along(ids[[g]])
     highlight<-ids[[g]] %in% c("SA_age65_refit","SA_person_wave_mi","ELSA")
